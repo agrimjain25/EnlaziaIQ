@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepare My Application · EnlaziaIQ</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('enlazia-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+.ar-hero{padding-top:48px;padding-bottom:8px}
+.ar-hero h1{font-size:clamp(32px,4.6vw,56px);max-width:18ch}
+.ar-vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.ar-vs .card{padding:18px 20px}
+.ar-vs .card h3{display:flex;align-items:center;gap:10px}
+.ar-vs .tag{font:500 10.5px var(--mono);color:var(--dim);border:1px solid var(--line);border-radius:100px;padding:2px 10px}
+.ar-vs .on{border-color:rgba(201,150,55,.45);background:linear-gradient(120deg,color-mix(in srgb,var(--g1) 14%,var(--glass)),var(--glass))}
+.ar-vs a.go{display:inline-block;margin-top:10px;font:600 12.5px var(--sans);color:var(--violet)}
+.ar-vs a.go:hover{text-decoration:underline}
+.ar-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:6px 0 22px}
+.ar-step{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px 15px;transition:.3s}
+.ar-step small{display:block;font:11px var(--mono);color:var(--dim);margin-bottom:4px}
+.ar-step b{font-weight:600;font-size:13.5px}
+.ar-step.done{border-color:var(--mint)}.ar-step.done small{color:var(--mint)}
+.ar-step.now{background:linear-gradient(120deg,var(--g1),var(--g2));border-color:transparent;color:var(--on)}.ar-step.now small{color:var(--on)}
+.ar-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.ar-grid>*{min-width:0}
+.ar-stack{display:grid;gap:14px}
+.ar-card h3{margin-bottom:4px}
+.ar-card .hint{color:var(--dim);font-size:13px;margin-bottom:12px}
+.ar-card textarea{min-height:110px}
+.ar-card .row{margin-top:12px}
+.ar-empty{border:1px dashed var(--line);border-radius:22px;padding:34px 22px;text-align:center;color:var(--dim);font-size:13.5px}
+.ar-empty b{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+.ar-log{display:grid;gap:8px;list-style:none}
+.ar-log li{font:12px/1.7 var(--mono);color:var(--dim);padding-left:16px;position:relative}
+.ar-log li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--violet)}
+.ar-q .row select,.ar-q .row input{flex:1 1 180px;width:auto}
+.ar-scheme .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ar-scheme .badge{margin-top:0;flex:none}
+.ar-scheme .val{color:var(--dim);font-size:13px;margin:4px 0 12px}
+.ar-scheme .list{margin-top:10px}
+.ar-scheme .item{grid-template-columns:86px minmax(0,1fr);padding:10px 14px}
+.ar-papers{margin-top:12px;font-size:13px;color:var(--dim)}
+.ar-papers b{color:var(--ink);font-weight:600}
+.ar-letter{white-space:pre-wrap;font:12.5px/1.75 var(--mono);background:var(--field);border:1px solid var(--line);border-radius:14px;padding:16px;margin:10px 0 0;color:var(--ink)}
+.TRUE{--c:var(--mint)}.FALSE{--c:var(--coral)}.UNKNOWN{--c:var(--amber)}
+.ar-conflict .row{margin-top:12px}
+.ar-consent{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font:400 12.5px/1.5 var(--sans);color:var(--dim)}
+.ar-consent input{width:auto;margin-top:3px}
+.ar-imp .changed{border-color:var(--violet)}
+.ar-lang{width:auto;min-width:0}
+@media(max-width:960px){.ar-grid,.ar-vs{grid-template-columns:minmax(0,1fr)}.ar-steps{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div id="cursorLight" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="nav">
+  <a class="brand" href="/"><img src="/assets/mark.jpg" alt="">Enlazia<b>IQ</b></a>
+  <nav><a href="/">Home</a><a href="/#/how-it-works">How it works</a><a href="/#/find-my-benefits">Find My Benefits</a><a href="/#/is-it-safe">Is it safe?</a><a href="/#/technology">Technology</a><a href="/apply" aria-current="page" style="color:var(--ink)">Prepare My Application</a></nav>
+  <span class="row"><select id="language" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="nl">Nederlands</option><option value="es">Español</option></select><button class="chip" id="theme" aria-pressed="false">Dark</button></span>
+</header>
+
+<main id="top"><section class="wrap ar-hero">
+<h1>Prepare my <em>application.</em></h1>
+<p class="lede">Your details come from Find My Benefits. This page shows only what is new.</p>
+<p class="pill">Papers checklist · Certificate check · Draft letters · What changed · Rule-change impact</p>
+</section><section class="wrap" style="padding-top:12px">
+<p class="note">Use made-up details only. With AI on, images and the names of missing details are sent to Google's Gemini. Results are preliminary.</p>
+<div id="empty" class="ar-empty" hidden><b>Start in Find My Benefits</b><p>Enter your details and check your schemes first.</p><a class="btn" href="/#/find-my-benefits"><span>Go to Find My Benefits →</span></a></div>
+<div class="ar-grid" id="work"><div class="ar-stack" id="out" aria-live="polite"></div><div class="ar-stack">
+<div class="card ar-card"><h3>Certificate check</h3><label for="doc">Income on your certificate (₹)<input id="doc" type="number" min="0"></label>
+<div class="row"><button class="btn small" id="check"><span>Cross-check</span></button></div>
+<label class="ar-consent"><input id="ok" type="checkbox"><span>I agree to send a sample image to Gemini.</span></label>
+<input id="file" type="file" accept="image/png,image/jpeg" aria-label="Certificate image"></div>
+<div class="card ar-card"><h3>What if a rule changes?</h3><p class="hint">Simulation only.</p><select id="rule" aria-label="Rule"></select><input id="val" type="number" aria-label="New value" placeholder="New value"><div class="row"><button class="btn small ghost" id="sim"><span>Show impact</span></button></div><div id="imp"></div></div>
+</div></div></section></main><div class="toast" id="toast" role="status"></div>
+<script src="/js/i18n-extra.js"></script>
+<script>
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* theme + cursor light, same behaviour as the main site */
+function applyTheme(t,save){document.documentElement.dataset.theme=t;if(save){try{localStorage.setItem('enlazia-theme',t)}catch(e){}}$('theme').textContent=t==='dark'?'Light':'Dark';$('theme').setAttribute('aria-pressed',t==='dark')}
+$('theme').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true);
+applyTheme(document.documentElement.dataset.theme,false);
+addEventListener('pointermove',e=>{const l=$('cursorLight');l.style.setProperty('--cx',e.clientX+'px');l.style.setProperty('--cy',e.clientY+'px');l.classList.add('on')},{passive:true});
+function toast(m){const t=$('toast');t.textContent=window.enlTranslate?enlTranslate(LANG,m):m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),3200)}
+
+const KEY='enlazia-case';
+let saved=null;try{saved=JSON.parse(sessionStorage.getItem(KEY))}catch(e){}
+const c={facts:saved?.facts||{},document:saved?.document||{},skipped:[],asked:0};
+let last=null,busy=false;
+const post=async(u,b)=>{const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}),d=await r.json();if(!r.ok)throw Error(d.error||'Something went wrong');return d};
+async function run(){
+  if(busy)return;busy=true;$('out').setAttribute('aria-busy','true');
+  try{last=await post('/api/case',c);c.facts={...last.facts};last.conflicts.forEach(x=>c.facts[x.fact]=x.you_said);
+    try{sessionStorage.setItem(KEY,JSON.stringify({...saved,facts:c.facts,document:c.document}))}catch(e){}draw()}
+  catch(e){toast(e.message)}finally{busy=false;$('out').removeAttribute('aria-busy')}
+}
+const card=(title,body,cls='')=>`<div class="card ar-card ${cls}"><h3>${title}</h3>${body}</div>`;
+const button=(data,text)=>`<button class="btn small" ${data}><span>${esc(text)}</span></button>`;
+function draw(){
+  const q=last.question,s=last.step;let h=card('Agent’s next step',`<p>${esc(s.why)}</p><p class="hint">Chosen by ${esc(s.by)}. Eligibility is decided only by the rules engine.</p>`);
+  last.unconfirmed.forEach((x,i)=>h+=card(`Confirm: ${esc(x.label)}`,`<p>Your certificate says ${esc(x.document)}. You have not given this yet.</p><div class="row">${button(`data-use="${i}"`,'Yes, use it')}</div>`,'need-info'));
+  last.conflicts.forEach((x,i)=>h+=card(`Mismatch: ${esc(x.label)}`,`<div class="row">${button(`data-pick="${i}:you_said"`,'I said '+x.you_said)}${button(`data-pick="${i}:document"`,'Certificate says '+x.document)}</div>`,'need-info'));
+  if(q){const o=q.type==='bool'?['Yes','No']:q.options;
+    h+=card(esc(q.question),`<div class="row">${o?`<select id="ans" aria-label="Your answer"><option value="">Choose…</option>${o.map(v=>`<option>${esc(v)}</option>`).join('')}</select>`:'<input id="ans" type="number" aria-label="Your answer">'}${button('id="send"','Answer')}${button('id="skip"',"I don't know")}</div>`,'need-info ar-q')}
+  const changed=last.pack.filter(p=>saved.seen?.[p.scheme]&&saved.seen[p.scheme]!==p.outcome);
+  if(changed.length)h+=card('What changed since Find My Benefits',changed.map(p=>`<p><b>${esc(p.name)}</b>: ${p.outcome==='eligible'?'now appears eligible':'now needs information'}</p>`).join(''));
+  if(last.papers.length)h+=card('Papers checklist',last.papers.map(p=>`<label class="ar-consent"><input type="checkbox"><span><b>${esc(p.paper)}</b><br>For: ${esc(p.schemes.join(', '))}</span></label>`).join(''));
+  last.letters.forEach(l=>h+=`<details class="card"><summary>Draft letter: ${esc(l.name)}</summary><pre class="ar-letter">${esc(l.text)}</pre></details>`);
+  if(!last.papers.length)h+='<div class="ar-empty"><b>Checklist and letters appear once a scheme looks eligible</b>Answer the question or check a certificate.</div>';
+  $('out').innerHTML=h;
+  if(q){$('send').onclick=()=>{const v=$('ans').value;if(v===''){toast('Choose an answer first');return}c.facts[q.fact]=q.type==='bool'?v==='Yes':q.type==='number'?+v:v;c.asked++;run()};$('skip').onclick=()=>{c.skipped.push(q.fact);c.asked++;run()}}
+  document.querySelectorAll('[data-use]').forEach(b=>b.onclick=()=>{const x=last.unconfirmed[b.dataset.use];c.facts[x.fact]=x.document;run()});
+  document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{const[i,k]=b.dataset.pick.split(':'),x=last.conflicts[i];c.facts[x.fact]=x[k];delete c.document[x.fact];run()});
+}
+$('check').onclick=()=>{if($('doc').value===''){toast('Enter the income first');return}c.document={income:+$('doc').value};run()};
+$('file').onchange=async()=>{if(!$('ok').checked){toast('Tick the consent box first');$('file').value='';return}
+  const f=new FormData();f.append('consent','yes');f.append('file',$('file').files[0]);
+  try{const r=await fetch('/api/documents/extract',{method:'POST',body:f}),d=await r.json();if(r.ok&&d.fields?.income)$('doc').value=d.fields.income;else toast(d.error||'Type the income in.')}catch(e){toast('Type the income in.')}};
+fetch('/api/catalog').then(r=>r.json()).then(d=>d.schemes.forEach(s=>s.rules.filter(r=>typeof r.value==='number').forEach(r=>$('rule').add(new Option(`${s.name}: ${r.text}`,s.id+'|'+r.id)))));
+$('sim').onclick=async()=>{if($('val').value===''){toast('Enter a new value');return}const[scheme,rule]=$('rule').value.split('|');
+  try{const d=await post('/api/impact',{scheme,rule,value:+$('val').value,facts:c.facts});$('imp').innerHTML=d.rows.map(r=>`<p>${r.changed?'<b>Changes</b>':'Same'} · ${esc(r.who)} (${esc(r.value)}): ${esc(r.before)} → ${esc(r.after)}</p>`).join('')}catch(e){toast(e.message)}};
+if(Object.keys(c.facts).length)run();else{$('empty').hidden=false;$('work').hidden=true}
+/* language: same choice as the main page (localStorage), applied to everything this page draws */
+var LANG='en';try{LANG=localStorage.getItem('enlazia-language')||'en'}catch(e){}
+if(!['en','hi','nl','es'].includes(LANG))LANG='en';
+let l10nTimer=0;
+function l10n(){clearTimeout(l10nTimer);l10nTimer=setTimeout(()=>{document.documentElement.lang=LANG;enlLocalize(document,LANG)},30)}
+async function setLang(l){
+  LANG=l;try{localStorage.setItem('enlazia-language',l)}catch(e){}
+  $('language').value=l;document.documentElement.lang=l;
+  if(l!=='en'){try{const[a,b]=await Promise.all([fetch('/api/catalog?lang=en'),fetch('/api/catalog?lang='+l)]);
+    if(a.ok&&b.ok){const en=(await a.json()).localized_questions||{},lo=(await b.json()).localized_questions||{};
+      for(const k in en)if(lo[k]){ENL_LOCALES[l][en[k].label]=lo[k].label;ENL_LOCALES[l][en[k].question]=lo[k].question}}}catch(e){}}
+  enlLocalize(document,l);
+}
+$('language').onchange=e=>setLang(e.target.value);
+new MutationObserver(l10n).observe(document.body,{childList:true,subtree:true,characterData:true});
+setLang(LANG);
+</script><script src="/js/countries.js"></script><script src="/js/coverage.js"></script><script src="/js/navfit.js"></script>
+</body></html>

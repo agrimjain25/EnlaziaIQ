@@ -1,0 +1,53 @@
+{
+  "not_real_world_accuracy": true,
+  "existing_set": {
+    "first_gate": {
+      "claims": 69,
+      "correct": 68,
+      "supported_allowed": "14/15",
+      "unsupported_stopped": "54/54",
+      "unsupported_wrongly_passed": 0,
+      "supported_wrongly_blocked": 0
+    },
+    "deep": {
+      "claims": 69,
+      "correct": 68,
+      "supported_allowed": "14/15",
+      "unsupported_stopped": "54/54",
+      "unsupported_wrongly_passed": 0,
+      "supported_wrongly_blocked": 1
+    },
+    "deep_misses": [
+      {
+        "text": "You are not ineligible for this scheme.",
+        "got": "blocked",
+        "want": "supported"
+      }
+    ]
+  },
+  "heldout_set": {
+    "first_gate": {
+      "claims": 32,
+      "correct": 27,
+      "supported_allowed": "8/13",
+      "unsupported_stopped": "19/19",
+      "unsupported_wrongly_passed": 0,
+      "supported_wrongly_blocked": 0
+    },
+    "deep": {
+      "claims": 32,
+      "correct": 31,
+      "supported_allowed": "12/13",
+      "unsupported_stopped": "19/19",
+      "unsupported_wrongly_passed": 0,
+      "supported_wrongly_blocked": 1
+    },
+    "deep_misses": [
+      {
+        "text": "Condition P2 is met, but P3 is not met.",
+        "got": "blocked",
+        "want": "supported"
+      }
+    ]
+  }
+}

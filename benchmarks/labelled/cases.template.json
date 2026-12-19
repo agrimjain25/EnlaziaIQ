@@ -1,0 +1,22 @@
+{
+  "_instructions": "Replace the example with cases that an independent reviewer labels from current official text. Cases without label_status='reviewed', reviewer, and source_clause are rejected.",
+  "cases": [
+    {
+      "example": true,
+      "id": "L-001",
+      "scheme": "apy",
+      "facts": {
+        "age": 30,
+        "bank": true,
+        "income_tax": false,
+        "indian_citizen": true
+      },
+      "expect": "eligible",
+      "clause": "write the official clause here",
+      "labelled_by": "initials",
+      "label_status": "example",
+      "source_clause": "",
+      "reviewer": ""
+    }
+  ]
+}

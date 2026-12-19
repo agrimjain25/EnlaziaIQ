@@ -1,0 +1,12 @@
+{
+  "kind": "synthetic document defect benchmark",
+  "not_ocr_accuracy": true,
+  "documents": 20,
+  "defects_injected": 11,
+  "defects_detected": 11,
+  "defects_missed": 0,
+  "clean_documents": 5,
+  "clean_wrongly_flagged": 0,
+  "unreadable_fields_left_unknown": "4/4",
+  "failures": []
+}

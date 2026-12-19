@@ -1,0 +1,3427 @@
+[
+ {
+  "id": "RG-X001",
+  "scheme": "pmkisan",
+  "note": "All conditions met",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X002",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K1: required fact missing",
+  "facts": {
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X003",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K1: condition violated",
+  "facts": {
+   "land_record": false,
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X004",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K2: required fact missing",
+  "facts": {
+   "land_record": true,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X005",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K2: condition violated",
+  "facts": {
+   "land_record": true,
+   "land_2019": false,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X006",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K3: required fact missing",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "govt_service": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X007",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K3: condition violated",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": true,
+   "govt_service": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X008",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K4: required fact missing",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X009",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K4: condition violated",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": true,
+   "public_office": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X010",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K5: required fact missing",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": false,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X011",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K5: condition violated",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": true,
+   "professional": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X012",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K6: required fact missing",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": false,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X013",
+  "scheme": "pmkisan",
+  "note": "pmkisan.K6: condition violated",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false,
+   "govt_service": false,
+   "public_office": false,
+   "professional": true,
+   "bank": true,
+   "state": "Maharashtra"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X014",
+  "scheme": "csss",
+  "note": "All conditions met",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X015",
+  "scheme": "csss",
+  "note": "csss.S1: required fact missing",
+  "facts": {
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X016",
+  "scheme": "csss",
+  "note": "csss.S1: condition violated",
+  "facts": {
+   "occupation": "Farmer",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X017",
+  "scheme": "csss",
+  "note": "csss.S2: required fact missing",
+  "facts": {
+   "occupation": "Student",
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X018",
+  "scheme": "csss",
+  "note": "csss.S2: condition violated",
+  "facts": {
+   "occupation": "Student",
+   "top20": false,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X019",
+  "scheme": "csss",
+  "note": "csss.S3: required fact missing",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "other_scholarship": false,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X020",
+  "scheme": "csss",
+  "note": "csss.S3: condition violated",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": false,
+   "other_scholarship": false,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X021",
+  "scheme": "csss",
+  "note": "csss.S4: required fact missing",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X022",
+  "scheme": "csss",
+  "note": "csss.S4: condition violated",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": true,
+   "income": 180000,
+   "state": "Karnataka"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X023",
+  "scheme": "csss",
+  "note": "csss.S5: required fact missing",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "state": "Karnataka"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X024",
+  "scheme": "csss",
+  "note": "csss.S5: at the limit qualifies",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 450000,
+   "state": "Karnataka"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X025",
+  "scheme": "csss",
+  "note": "csss.S5: just above the limit fails",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 450001,
+   "state": "Karnataka"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X026",
+  "scheme": "vayvandana",
+  "note": "All conditions met",
+  "facts": {
+   "age": 72,
+   "state": "Tamil Nadu"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X027",
+  "scheme": "vayvandana",
+  "note": "vayvandana.H1: required fact missing",
+  "facts": {
+   "state": "Tamil Nadu"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X028",
+  "scheme": "vayvandana",
+  "note": "vayvandana.H1: at the minimum qualifies",
+  "facts": {
+   "age": 70,
+   "state": "Tamil Nadu"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X029",
+  "scheme": "vayvandana",
+  "note": "vayvandana.H1: just below the minimum fails",
+  "facts": {
+   "age": 69,
+   "state": "Tamil Nadu"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X030",
+  "scheme": "apy",
+  "note": "All conditions met",
+  "facts": {
+   "age": 30,
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X031",
+  "scheme": "apy",
+  "note": "apy.P1: required fact missing",
+  "facts": {
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X032",
+  "scheme": "apy",
+  "note": "apy.P1: lower bound qualifies",
+  "facts": {
+   "age": 18,
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X033",
+  "scheme": "apy",
+  "note": "apy.P1: upper bound qualifies",
+  "facts": {
+   "age": 40,
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X034",
+  "scheme": "apy",
+  "note": "apy.P1: below the range fails",
+  "facts": {
+   "age": 17,
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X035",
+  "scheme": "apy",
+  "note": "apy.P1: above the range fails",
+  "facts": {
+   "age": 41,
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X036",
+  "scheme": "apy",
+  "note": "apy.P2: required fact missing",
+  "facts": {
+   "age": 30,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X037",
+  "scheme": "apy",
+  "note": "apy.P2: condition violated",
+  "facts": {
+   "age": 30,
+   "bank": false,
+   "income_tax": false,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X038",
+  "scheme": "apy",
+  "note": "apy.P3: required fact missing",
+  "facts": {
+   "age": 30,
+   "bank": true,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X039",
+  "scheme": "apy",
+  "note": "apy.P3: condition violated",
+  "facts": {
+   "age": 30,
+   "bank": true,
+   "income_tax": true,
+   "indian_citizen": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X040",
+  "scheme": "apy",
+  "note": "apy.P4: required fact missing",
+  "facts": {
+   "age": 30,
+   "bank": true,
+   "income_tax": false,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X041",
+  "scheme": "apy",
+  "note": "apy.P4: condition violated",
+  "facts": {
+   "age": 30,
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": false,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X042",
+  "scheme": "pmegp",
+  "note": "All conditions met",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X043",
+  "scheme": "pmegp",
+  "note": "pmegp.M1: required fact missing",
+  "facts": {
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X044",
+  "scheme": "pmegp",
+  "note": "pmegp.M1: at the minimum qualifies",
+  "facts": {
+   "age": 18,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X045",
+  "scheme": "pmegp",
+  "note": "pmegp.M1: just below the minimum fails",
+  "facts": {
+   "age": 17,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X046",
+  "scheme": "pmegp",
+  "note": "pmegp.M2: required fact missing",
+  "facts": {
+   "age": 31,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X047",
+  "scheme": "pmegp",
+  "note": "pmegp.M2: condition violated",
+  "facts": {
+   "age": 31,
+   "new_enterprise": false,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X048",
+  "scheme": "pmegp",
+  "note": "pmegp.M3: required fact missing",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X049",
+  "scheme": "pmegp",
+  "note": "pmegp.M3: condition violated",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": false,
+   "project_cost": 4000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X050",
+  "scheme": "pmegp",
+  "note": "pmegp.M4: required fact missing",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X051",
+  "scheme": "pmegp",
+  "note": "pmegp.M4: at the limit qualifies",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 5000000,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X052",
+  "scheme": "pmegp",
+  "note": "pmegp.M4: just above the limit fails",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 5000001,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X053",
+  "scheme": "pmegp",
+  "note": "pmegp.M5: at the threshold needs no extra evidence",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 1000000,
+   "education8": false,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X054",
+  "scheme": "pmegp",
+  "note": "pmegp.M5: above the threshold passes with the required evidence",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 1000001,
+   "education8": true,
+   "state": "Delhi"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X055",
+  "scheme": "pmegp",
+  "note": "pmegp.M5: above the threshold fails without the evidence",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 1000001,
+   "education8": false,
+   "state": "Delhi"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X056",
+  "scheme": "pmegp",
+  "note": "pmegp.M5: above the threshold, evidence not stated",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 1000001,
+   "state": "Delhi"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X057",
+  "scheme": "lek_ladki",
+  "note": "All conditions met",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X058",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L1: required fact missing",
+  "facts": {
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X059",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L1: condition violated",
+  "facts": {
+   "state": "Karnataka",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "not_applicable"
+ },
+ {
+  "id": "RG-X060",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L2: required fact missing",
+  "facts": {
+   "state": "Maharashtra",
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X061",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L2: condition violated",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": false,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X062",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L3: required fact missing",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X063",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L3: value outside the allowed list fails",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Other",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X064",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L3: Orange is allowed",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Orange",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X065",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L4: required fact missing",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X066",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L4: at the limit qualifies",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 100000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X067",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L4: just above the limit fails",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 100001,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X068",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L5: required fact missing",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X069",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L5: condition violated",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": false,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X070",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L6: required fact missing",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_planning_required": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X071",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L6: condition violated",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": false,
+   "family_planning_required": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X072",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L7: required fact missing",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X073",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L7: triggered and evidence present",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": true,
+   "family_planning": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X074",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L7: triggered without the evidence fails",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": true,
+   "family_planning": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X075",
+  "scheme": "lek_ladki",
+  "note": "lek_ladki.L7: triggered, evidence not stated",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X076",
+  "scheme": "pmfby",
+  "note": "All conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "land_status": "Tenant",
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X077",
+  "scheme": "pmfby",
+  "note": "pmfby.F1: required fact missing",
+  "facts": {
+   "notified_crop": true,
+   "land_status": "Tenant",
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X078",
+  "scheme": "pmfby",
+  "note": "pmfby.F1: condition violated",
+  "facts": {
+   "occupation": "Student",
+   "notified_crop": true,
+   "land_status": "Tenant",
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X079",
+  "scheme": "pmfby",
+  "note": "pmfby.F2: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "land_status": "Tenant",
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X080",
+  "scheme": "pmfby",
+  "note": "pmfby.F2: condition violated",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": false,
+   "land_status": "Tenant",
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X081",
+  "scheme": "pmfby",
+  "note": "pmfby.F3: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X082",
+  "scheme": "pmfby",
+  "note": "pmfby.F3: value outside the allowed list fails",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "land_status": "None",
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X083",
+  "scheme": "pmfby",
+  "note": "pmfby.F3: Owner is allowed",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "land_status": "Owner",
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X084",
+  "scheme": "pmfby",
+  "note": "pmfby.F3: Sharecropper is allowed",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "land_status": "Sharecropper",
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X085",
+  "scheme": "pmfby",
+  "note": "pmfby.F4: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "land_status": "Tenant"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X086",
+  "scheme": "pmfby",
+  "note": "pmfby.F4: condition violated",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "land_status": "Tenant",
+   "bank": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X087",
+  "scheme": "kcc",
+  "note": "All conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X088",
+  "scheme": "kcc",
+  "note": "kcc.K1: required fact missing",
+  "facts": {
+   "age": 75,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X089",
+  "scheme": "kcc",
+  "note": "kcc.K1: condition violated",
+  "facts": {
+   "occupation": "Student",
+   "age": 75,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X090",
+  "scheme": "kcc",
+  "note": "kcc.K2: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X091",
+  "scheme": "kcc",
+  "note": "kcc.K2: lower bound qualifies",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 18,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X092",
+  "scheme": "kcc",
+  "note": "kcc.K2: below the range fails",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 17,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X093",
+  "scheme": "kcc",
+  "note": "kcc.K2: above the range fails",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 76,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X094",
+  "scheme": "kcc",
+  "note": "kcc.K3: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X095",
+  "scheme": "kcc",
+  "note": "kcc.K3: value outside the allowed list fails",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "None",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X096",
+  "scheme": "kcc",
+  "note": "kcc.K3: Tenant is allowed",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Tenant",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X097",
+  "scheme": "kcc",
+  "note": "kcc.K3: Sharecropper is allowed",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Sharecropper",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X098",
+  "scheme": "kcc",
+  "note": "kcc.K4: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Owner",
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X099",
+  "scheme": "kcc",
+  "note": "kcc.K4: condition violated",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Owner",
+   "bank": false,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X100",
+  "scheme": "kcc",
+  "note": "kcc.K5: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Owner",
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X101",
+  "scheme": "kcc",
+  "note": "kcc.K5: condition violated",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X102",
+  "scheme": "kusum",
+  "note": "All conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true,
+   "pump_status": "Diesel pump"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X103",
+  "scheme": "kusum",
+  "note": "kusum.U1: required fact missing",
+  "facts": {
+   "land_record": true,
+   "pump_status": "Diesel pump"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X104",
+  "scheme": "kusum",
+  "note": "kusum.U1: condition violated",
+  "facts": {
+   "occupation": "Student",
+   "land_record": true,
+   "pump_status": "Diesel pump"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X105",
+  "scheme": "kusum",
+  "note": "kusum.U2: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "pump_status": "Diesel pump"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X106",
+  "scheme": "kusum",
+  "note": "kusum.U2: condition violated",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": false,
+   "pump_status": "Diesel pump"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X107",
+  "scheme": "kusum",
+  "note": "kusum.U3: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X108",
+  "scheme": "kusum",
+  "note": "kusum.U3: value outside the allowed list fails",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true,
+   "pump_status": "Grid pump"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X109",
+  "scheme": "kusum",
+  "note": "kusum.U3: No grid connection is allowed",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true,
+   "pump_status": "No grid connection"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X110",
+  "scheme": "pmkmy",
+  "note": "All conditions met",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X111",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D1: required fact missing",
+  "facts": {
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X112",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D1: lower bound qualifies",
+  "facts": {
+   "age": 18,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X113",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D1: below the range fails",
+  "facts": {
+   "age": 17,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X114",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D1: above the range fails",
+  "facts": {
+   "age": 41,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X115",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D2: required fact missing",
+  "facts": {
+   "age": 40,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X116",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D2: condition violated",
+  "facts": {
+   "age": 40,
+   "land_record": false,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X117",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D3: required fact missing",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X118",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D3: just above the limit fails",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 3,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X119",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D4: required fact missing",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X120",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D4: condition violated",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": true,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X121",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D5: required fact missing",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X122",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D5: condition violated",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": true,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X123",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D6: required fact missing",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X124",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D6: condition violated",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": true,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X125",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D7: required fact missing",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X126",
+  "scheme": "pmkmy",
+  "note": "pmkmy.D7: condition violated",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X127",
+  "scheme": "aif",
+  "note": "All conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "agri_infra_project": true,
+   "loan_amount": 20000000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X128",
+  "scheme": "aif",
+  "note": "aif.A1: required fact missing",
+  "facts": {
+   "agri_infra_project": true,
+   "loan_amount": 20000000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X129",
+  "scheme": "aif",
+  "note": "aif.A1: branch 2 alone is enough",
+  "facts": {
+   "occupation": "Farmer",
+   "agri_infra_project": true,
+   "loan_amount": 20000000,
+   "agri_organisation": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X130",
+  "scheme": "aif",
+  "note": "aif.A1: every branch violated fails",
+  "facts": {
+   "occupation": "Student",
+   "agri_infra_project": true,
+   "loan_amount": 20000000,
+   "agri_organisation": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X131",
+  "scheme": "aif",
+  "note": "aif.A2: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "loan_amount": 20000000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X132",
+  "scheme": "aif",
+  "note": "aif.A2: condition violated",
+  "facts": {
+   "occupation": "Farmer",
+   "agri_infra_project": false,
+   "loan_amount": 20000000
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X133",
+  "scheme": "aif",
+  "note": "aif.A3: required fact missing",
+  "facts": {
+   "occupation": "Farmer",
+   "agri_infra_project": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X134",
+  "scheme": "aif",
+  "note": "aif.A3: just above the limit fails",
+  "facts": {
+   "occupation": "Farmer",
+   "agri_infra_project": true,
+   "loan_amount": 20000001
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X135",
+  "scheme": "sc_pms",
+  "note": "All conditions met",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X136",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P1: required fact missing",
+  "facts": {
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X137",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P1: condition violated",
+  "facts": {
+   "social_category": "General",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X138",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P2: required fact missing",
+  "facts": {
+   "social_category": "SC",
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X139",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P2: just above the limit fails",
+  "facts": {
+   "social_category": "SC",
+   "income": 250001,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X140",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P3: required fact missing",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X141",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P3: value outside the allowed list fails",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Class 9",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X142",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P3: Class 11-12 is allowed",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Class 11-12",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X143",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P3: AICTE technical degree or diploma is allowed",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "AICTE technical degree or diploma",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X144",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P4: required fact missing",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X145",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P4: condition violated",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": true,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X146",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P5: required fact missing",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X147",
+  "scheme": "sc_pms",
+  "note": "sc_pms.P5: condition violated",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X148",
+  "scheme": "yasasvi",
+  "note": "All conditions met",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X149",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y1: required fact missing",
+  "facts": {
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X150",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y1: value outside the allowed list fails",
+  "facts": {
+   "social_category": "General",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X151",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y1: EBC is allowed",
+  "facts": {
+   "social_category": "EBC",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X152",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y1: DNT is allowed",
+  "facts": {
+   "social_category": "DNT",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X153",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y2: required fact missing",
+  "facts": {
+   "social_category": "OBC",
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X154",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y2: just above the limit fails",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250001,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X155",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y3: required fact missing",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X156",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y3: value outside the allowed list fails",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 10",
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X157",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y3: Class 11-12 is allowed",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 11-12",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X158",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y4: required fact missing",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 9"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X159",
+  "scheme": "yasasvi",
+  "note": "yasasvi.Y4: condition violated",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X160",
+  "scheme": "pragati",
+  "note": "All conditions met",
+  "facts": {
+   "gender": "Female",
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X161",
+  "scheme": "pragati",
+  "note": "pragati.G1: required fact missing",
+  "facts": {
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X162",
+  "scheme": "pragati",
+  "note": "pragati.G1: condition violated",
+  "facts": {
+   "gender": "Male",
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800000
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X163",
+  "scheme": "pragati",
+  "note": "pragati.G2: required fact missing",
+  "facts": {
+   "gender": "Female",
+   "income": 800000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X164",
+  "scheme": "pragati",
+  "note": "pragati.G2: condition violated",
+  "facts": {
+   "gender": "Female",
+   "study_level": "Class 9",
+   "income": 800000
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X165",
+  "scheme": "pragati",
+  "note": "pragati.G3: required fact missing",
+  "facts": {
+   "gender": "Female",
+   "study_level": "AICTE technical degree or diploma"
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X166",
+  "scheme": "pragati",
+  "note": "pragati.G3: just above the limit fails",
+  "facts": {
+   "gender": "Female",
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800001
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X167",
+  "scheme": "nmmss",
+  "note": "All conditions met",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 55,
+   "income": 350000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X168",
+  "scheme": "nmmss",
+  "note": "nmmss.N1: required fact missing",
+  "facts": {
+   "education8": true,
+   "prev_marks_pct": 55,
+   "income": 350000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X169",
+  "scheme": "nmmss",
+  "note": "nmmss.N1: condition violated",
+  "facts": {
+   "study_level": "Class 10",
+   "education8": true,
+   "prev_marks_pct": 55,
+   "income": 350000
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X170",
+  "scheme": "nmmss",
+  "note": "nmmss.N2: required fact missing",
+  "facts": {
+   "study_level": "Class 9",
+   "prev_marks_pct": 55,
+   "income": 350000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X171",
+  "scheme": "nmmss",
+  "note": "nmmss.N2: condition violated",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": false,
+   "prev_marks_pct": 55,
+   "income": 350000
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X172",
+  "scheme": "nmmss",
+  "note": "nmmss.N3: required fact missing",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "income": 350000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X173",
+  "scheme": "nmmss",
+  "note": "nmmss.N3: branch 2 alone is enough",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 50,
+   "income": 350000,
+   "social_category": "SC"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X174",
+  "scheme": "nmmss",
+  "note": "nmmss.N3: every branch violated fails",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 54,
+   "income": 350000,
+   "social_category": "General"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X175",
+  "scheme": "nmmss",
+  "note": "nmmss.N4: required fact missing",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 55
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X176",
+  "scheme": "nmmss",
+  "note": "nmmss.N4: just above the limit fails",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 55,
+   "income": 350001
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X177",
+  "scheme": "vidyalaxmi",
+  "note": "All conditions met",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": false,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X178",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V1: required fact missing",
+  "facts": {
+   "other_scholarship": false,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X179",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V1: condition violated",
+  "facts": {
+   "admitted_top_institution": false,
+   "other_scholarship": false,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X180",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V2: required fact missing",
+  "facts": {
+   "admitted_top_institution": true,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X181",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V2: condition violated",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": true,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X182",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V3: required fact missing",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X183",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V3: just above the limit fails",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": false,
+   "income": 800001,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X184",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V4: required fact missing",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": false,
+   "income": 800000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X185",
+  "scheme": "vidyalaxmi",
+  "note": "vidyalaxmi.V4: condition violated",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": false,
+   "income": 800000,
+   "indian_citizen": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X186",
+  "scheme": "ignoaps",
+  "note": "All conditions met",
+  "facts": {
+   "age": 60,
+   "bpl": true,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X187",
+  "scheme": "ignoaps",
+  "note": "ignoaps.O1: required fact missing",
+  "facts": {
+   "bpl": true,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X188",
+  "scheme": "ignoaps",
+  "note": "ignoaps.O1: just below the minimum fails",
+  "facts": {
+   "age": 59,
+   "bpl": true,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X189",
+  "scheme": "ignoaps",
+  "note": "ignoaps.O2: required fact missing",
+  "facts": {
+   "age": 60,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X190",
+  "scheme": "ignoaps",
+  "note": "ignoaps.O2: condition violated",
+  "facts": {
+   "age": 60,
+   "bpl": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X191",
+  "scheme": "ignoaps",
+  "note": "ignoaps.O3: required fact missing",
+  "facts": {
+   "age": 60,
+   "bpl": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X192",
+  "scheme": "ignoaps",
+  "note": "ignoaps.O3: condition violated",
+  "facts": {
+   "age": 60,
+   "bpl": true,
+   "indian_citizen": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X193",
+  "scheme": "rvy",
+  "note": "All conditions met",
+  "facts": {
+   "age": 61,
+   "bpl": true,
+   "age_related_impairment": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X194",
+  "scheme": "rvy",
+  "note": "rvy.R1: required fact missing",
+  "facts": {
+   "bpl": true,
+   "age_related_impairment": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X195",
+  "scheme": "rvy",
+  "note": "rvy.R1: at the minimum qualifies",
+  "facts": {
+   "age": 60,
+   "bpl": true,
+   "age_related_impairment": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X196",
+  "scheme": "rvy",
+  "note": "rvy.R1: just below the minimum fails",
+  "facts": {
+   "age": 59,
+   "bpl": true,
+   "age_related_impairment": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X197",
+  "scheme": "rvy",
+  "note": "rvy.R2: required fact missing",
+  "facts": {
+   "age": 61,
+   "age_related_impairment": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X198",
+  "scheme": "rvy",
+  "note": "rvy.R2: condition violated",
+  "facts": {
+   "age": 61,
+   "bpl": false,
+   "age_related_impairment": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X199",
+  "scheme": "rvy",
+  "note": "rvy.R3: required fact missing",
+  "facts": {
+   "age": 61,
+   "bpl": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X200",
+  "scheme": "rvy",
+  "note": "rvy.R3: condition violated",
+  "facts": {
+   "age": 61,
+   "bpl": true,
+   "age_related_impairment": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X201",
+  "scheme": "scss",
+  "note": "All conditions met",
+  "facts": {
+   "age": 58,
+   "retired_superannuation": true,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X202",
+  "scheme": "scss",
+  "note": "scss.S1: required fact missing",
+  "facts": {
+   "retired_superannuation": true,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X203",
+  "scheme": "scss",
+  "note": "scss.S1: branch 1 alone is enough",
+  "facts": {
+   "age": 60,
+   "retired_superannuation": true,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X204",
+  "scheme": "scss",
+  "note": "scss.S1: branch 2 alone is enough",
+  "facts": {
+   "age": 55,
+   "retired_superannuation": true,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X205",
+  "scheme": "scss",
+  "note": "scss.S1: every branch violated fails",
+  "facts": {
+   "age": 54,
+   "retired_superannuation": true,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X206",
+  "scheme": "scss",
+  "note": "scss.S2: required fact missing",
+  "facts": {
+   "age": 58,
+   "retired_superannuation": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X207",
+  "scheme": "scss",
+  "note": "scss.S2: condition violated",
+  "facts": {
+   "age": 58,
+   "retired_superannuation": true,
+   "indian_citizen": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X208",
+  "scheme": "annapurna",
+  "note": "All conditions met",
+  "facts": {
+   "age": 65,
+   "bpl": true,
+   "receives_pension": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X209",
+  "scheme": "annapurna",
+  "note": "annapurna.W1: required fact missing",
+  "facts": {
+   "bpl": true,
+   "receives_pension": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X210",
+  "scheme": "annapurna",
+  "note": "annapurna.W1: at the minimum qualifies",
+  "facts": {
+   "age": 60,
+   "bpl": true,
+   "receives_pension": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X211",
+  "scheme": "annapurna",
+  "note": "annapurna.W1: just below the minimum fails",
+  "facts": {
+   "age": 59,
+   "bpl": true,
+   "receives_pension": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X212",
+  "scheme": "annapurna",
+  "note": "annapurna.W2: required fact missing",
+  "facts": {
+   "age": 65,
+   "receives_pension": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X213",
+  "scheme": "annapurna",
+  "note": "annapurna.W2: condition violated",
+  "facts": {
+   "age": 65,
+   "bpl": false,
+   "receives_pension": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X214",
+  "scheme": "annapurna",
+  "note": "annapurna.W3: required fact missing",
+  "facts": {
+   "age": 65,
+   "bpl": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X215",
+  "scheme": "annapurna",
+  "note": "annapurna.W3: condition violated",
+  "facts": {
+   "age": 65,
+   "bpl": true,
+   "receives_pension": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X216",
+  "scheme": "pmsby",
+  "note": "All conditions met",
+  "facts": {
+   "age": 70,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X217",
+  "scheme": "pmsby",
+  "note": "pmsby.B1: required fact missing",
+  "facts": {
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X218",
+  "scheme": "pmsby",
+  "note": "pmsby.B1: lower bound qualifies",
+  "facts": {
+   "age": 18,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X219",
+  "scheme": "pmsby",
+  "note": "pmsby.B1: below the range fails",
+  "facts": {
+   "age": 17,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X220",
+  "scheme": "pmsby",
+  "note": "pmsby.B1: above the range fails",
+  "facts": {
+   "age": 71,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X221",
+  "scheme": "pmsby",
+  "note": "pmsby.B2: required fact missing",
+  "facts": {
+   "age": 70
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X222",
+  "scheme": "pmsby",
+  "note": "pmsby.B2: condition violated",
+  "facts": {
+   "age": 70,
+   "bank": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X223",
+  "scheme": "mudra",
+  "note": "All conditions met",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X224",
+  "scheme": "mudra",
+  "note": "mudra.Q1: required fact missing",
+  "facts": {
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X225",
+  "scheme": "mudra",
+  "note": "mudra.Q1: condition violated",
+  "facts": {
+   "indian_citizen": false,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X226",
+  "scheme": "mudra",
+  "note": "mudra.Q2: required fact missing",
+  "facts": {
+   "indian_citizen": true,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X227",
+  "scheme": "mudra",
+  "note": "mudra.Q2: just below the minimum fails",
+  "facts": {
+   "indian_citizen": true,
+   "age": 17,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X228",
+  "scheme": "mudra",
+  "note": "mudra.Q3: required fact missing",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X229",
+  "scheme": "mudra",
+  "note": "mudra.Q3: condition violated",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": false,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X230",
+  "scheme": "mudra",
+  "note": "mudra.Q4: required fact missing",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X231",
+  "scheme": "mudra",
+  "note": "mudra.Q4: just above the limit fails",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000001,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X232",
+  "scheme": "mudra",
+  "note": "mudra.Q5: required fact missing",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "repaid_tarun_loan": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X233",
+  "scheme": "mudra",
+  "note": "mudra.Q5: condition violated",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "loan_defaulter": true,
+   "repaid_tarun_loan": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X234",
+  "scheme": "mudra",
+  "note": "mudra.Q6: at the threshold needs no extra evidence",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X235",
+  "scheme": "mudra",
+  "note": "mudra.Q6: above the threshold passes with the required evidence",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 1000001,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X236",
+  "scheme": "mudra",
+  "note": "mudra.Q6: above the threshold fails without the evidence",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 1000001,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X237",
+  "scheme": "mudra",
+  "note": "mudra.Q6: above the threshold, evidence not stated",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 1000001,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X238",
+  "scheme": "standup",
+  "note": "All conditions met",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X239",
+  "scheme": "standup",
+  "note": "standup.T1: required fact missing",
+  "facts": {
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X240",
+  "scheme": "standup",
+  "note": "standup.T1: at the minimum qualifies",
+  "facts": {
+   "age": 18,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X241",
+  "scheme": "standup",
+  "note": "standup.T1: just below the minimum fails",
+  "facts": {
+   "age": 17,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X242",
+  "scheme": "standup",
+  "note": "standup.T2: required fact missing",
+  "facts": {
+   "age": 30,
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X243",
+  "scheme": "standup",
+  "note": "standup.T2: branch 2 alone is enough",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false,
+   "social_category": "SC"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X244",
+  "scheme": "standup",
+  "note": "standup.T2: every branch violated fails",
+  "facts": {
+   "age": 30,
+   "gender": "Male",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false,
+   "social_category": "General"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X245",
+  "scheme": "standup",
+  "note": "standup.T3: required fact missing",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X246",
+  "scheme": "standup",
+  "note": "standup.T3: condition violated",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": false,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X247",
+  "scheme": "standup",
+  "note": "standup.T4: required fact missing",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X248",
+  "scheme": "standup",
+  "note": "standup.T4: upper bound qualifies",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 10000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X249",
+  "scheme": "standup",
+  "note": "standup.T4: below the range fails",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 999999,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X250",
+  "scheme": "standup",
+  "note": "standup.T4: above the range fails",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 10000001,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X251",
+  "scheme": "standup",
+  "note": "standup.T5: required fact missing",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X252",
+  "scheme": "standup",
+  "note": "standup.T5: condition violated",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X253",
+  "scheme": "cgtmse",
+  "note": "All conditions met",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 50000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X254",
+  "scheme": "cgtmse",
+  "note": "cgtmse.E1: required fact missing",
+  "facts": {
+   "loan_amount": 50000000,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X255",
+  "scheme": "cgtmse",
+  "note": "cgtmse.E1: condition violated",
+  "facts": {
+   "msme_registered": false,
+   "loan_amount": 50000000,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X256",
+  "scheme": "cgtmse",
+  "note": "cgtmse.E2: required fact missing",
+  "facts": {
+   "msme_registered": true,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X257",
+  "scheme": "cgtmse",
+  "note": "cgtmse.E2: at the limit qualifies",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 100000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X258",
+  "scheme": "cgtmse",
+  "note": "cgtmse.E2: just above the limit fails",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 100000001,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X259",
+  "scheme": "cgtmse",
+  "note": "cgtmse.E3: required fact missing",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 50000000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X260",
+  "scheme": "cgtmse",
+  "note": "cgtmse.E3: condition violated",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 50000000,
+   "loan_defaulter": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X261",
+  "scheme": "pmfme",
+  "note": "All conditions met",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": false,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X262",
+  "scheme": "pmfme",
+  "note": "pmfme.X1: required fact missing",
+  "facts": {
+   "new_enterprise": false,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X263",
+  "scheme": "pmfme",
+  "note": "pmfme.X1: condition violated",
+  "facts": {
+   "food_processing": false,
+   "new_enterprise": false,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X264",
+  "scheme": "pmfme",
+  "note": "pmfme.X2: required fact missing",
+  "facts": {
+   "food_processing": true,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X265",
+  "scheme": "pmfme",
+  "note": "pmfme.X2: condition violated",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": true,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X266",
+  "scheme": "pmfme",
+  "note": "pmfme.X3: required fact missing",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X267",
+  "scheme": "pmfme",
+  "note": "pmfme.X3: just below the minimum fails",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": false,
+   "age": 17,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X268",
+  "scheme": "pmfme",
+  "note": "pmfme.X4: required fact missing",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": false,
+   "age": 18
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X269",
+  "scheme": "pmfme",
+  "note": "pmfme.X4: condition violated",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": false,
+   "age": 18,
+   "bank": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X270",
+  "scheme": "sisfs",
+  "note": "All conditions met",
+  "facts": {
+   "dpiit_recognised": true,
+   "years_incorporated": 2,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-X271",
+  "scheme": "sisfs",
+  "note": "sisfs.Z1: required fact missing",
+  "facts": {
+   "years_incorporated": 2,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X272",
+  "scheme": "sisfs",
+  "note": "sisfs.Z1: condition violated",
+  "facts": {
+   "dpiit_recognised": false,
+   "years_incorporated": 2,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X273",
+  "scheme": "sisfs",
+  "note": "sisfs.Z2: required fact missing",
+  "facts": {
+   "dpiit_recognised": true,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X274",
+  "scheme": "sisfs",
+  "note": "sisfs.Z2: just above the limit fails",
+  "facts": {
+   "dpiit_recognised": true,
+   "years_incorporated": 3,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-X275",
+  "scheme": "sisfs",
+  "note": "sisfs.Z3: required fact missing",
+  "facts": {
+   "dpiit_recognised": true,
+   "years_incorporated": 2
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-X276",
+  "scheme": "sisfs",
+  "note": "sisfs.Z3: condition violated",
+  "facts": {
+   "dpiit_recognised": true,
+   "years_incorporated": 2,
+   "prior_govt_funding_over_10L": true
+  },
+  "expect": "not"
+ }
+]

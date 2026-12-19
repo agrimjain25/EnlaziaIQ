@@ -1,0 +1,27 @@
+name: gate
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: pip install -r requirements.txt pytest httpx
+      - run: python -m backend.gate
+      - run: python -m backend.mutation
+      - run: python -m backend.packcheck
+      - run: python -m backend.boundary --check
+      - run: python -m backend.gate_full
+      - run: python -m backend.mutation_full --min-score 100
+      - run: python -m backend.parity
+      - run: python -m backend.benchmark
+      - run: python -m backend.verifier_benchmark
+      - run: python -m backend.verifier_deep_benchmark
+      - run: python -m backend.document_benchmark
+      - run: python -m backend.ux_benchmark
+      - run: python -m backend.scale_benchmark
+      - run: python -m pytest -q
+      - run: node --test tests/*.test.js

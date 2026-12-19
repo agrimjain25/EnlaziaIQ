@@ -1,0 +1,1991 @@
+[
+ {
+  "id": "pmkisan",
+  "audience": [
+   "farmer"
+  ],
+  "cat": "Agriculture",
+  "name": "PM-KISAN Samman Nidhi",
+  "value": "₹6,000 a year",
+  "ver": "0.2",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "land_record",
+    "label": "Land record / cultivator evidence",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Beneficiary bank account evidence",
+    "required": true
+   }
+  ],
+  "source": "https://fw.pmkisan.gov.in/Documents/Revised%20Operational%20Guidelines%20-%20PM-Kisan%20Scheme.pdf",
+  "note": "North-Eastern States and Jharkhand have land-record exceptions that are not modelled. Institutional landholders are excluded.",
+  "retrieved": "2026-12-05",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "K1",
+    "fact": "land_record",
+    "op": "eq",
+    "value": true,
+    "text": "Farmer family's cultivable land is in the land records",
+    "clause": "Guidelines §3, §5.1"
+   },
+   {
+    "id": "K2",
+    "fact": "land_2019",
+    "op": "eq",
+    "value": true,
+    "text": "Land held by the cut-off date, or inherited",
+    "clause": "Guidelines §5.2"
+   },
+   {
+    "id": "K3",
+    "fact": "income_tax",
+    "op": "eq",
+    "value": false,
+    "text": "No income tax paid in the last assessment year",
+    "clause": "Guidelines §4.1(b)(v)"
+   },
+   {
+    "id": "K4",
+    "fact": "govt_service",
+    "op": "eq",
+    "value": false,
+    "text": "No excluded government service or pension",
+    "clause": "Guidelines §4.1(b)(iii)-(iv)"
+   },
+   {
+    "id": "K5",
+    "fact": "public_office",
+    "op": "eq",
+    "value": false,
+    "text": "No listed public office",
+    "clause": "Guidelines §4.1(b)(i)-(ii)"
+   },
+   {
+    "id": "K6",
+    "fact": "professional",
+    "op": "eq",
+    "value": false,
+    "text": "No practising registered professional",
+    "clause": "Guidelines §4.1(b)(vi)"
+   }
+  ]
+ },
+ {
+  "id": "csss",
+  "audience": [
+   "student"
+  ],
+  "cat": "Education",
+  "name": "PM-USP Central Sector Scholarship",
+  "value": "₹12,000 to ₹20,000 a year",
+  "ver": "0.2",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": "2022-23",
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "income",
+    "label": "Family income certificate",
+    "required": true
+   },
+   {
+    "id": "top20",
+    "label": "Class XII board merit evidence",
+    "required": true
+   },
+   {
+    "id": "regular_course",
+    "label": "Institution and course proof",
+    "required": true
+   }
+  ],
+  "source": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_DOHE_CSSS.pdf",
+  "note": "Covers fresh applications. Awards are limited by slots, so meeting the conditions does not guarantee selection. Renewal rules are not modelled.",
+  "retrieved": "2026-12-05",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "S1",
+    "fact": "occupation",
+    "op": "eq",
+    "value": "Student",
+    "text": "Applicant is a student",
+    "clause": "Guidelines §2"
+   },
+   {
+    "id": "S2",
+    "fact": "top20",
+    "op": "eq",
+    "value": true,
+    "text": "Above the 80th percentile in Class XII",
+    "clause": "Guidelines §4(i)"
+   },
+   {
+    "id": "S3",
+    "fact": "regular_course",
+    "op": "eq",
+    "value": true,
+    "text": "Regular course at a recognised institution",
+    "clause": "Guidelines §4(ii)-(iii)"
+   },
+   {
+    "id": "S4",
+    "fact": "other_scholarship",
+    "op": "eq",
+    "value": false,
+    "text": "No other scholarship or fee waiver",
+    "clause": "Guidelines §4(iv)"
+   },
+   {
+    "id": "S5",
+    "fact": "income",
+    "op": "lte",
+    "value": 450000,
+    "text": "Family income at most ₹4,50,000",
+    "clause": "Guidelines §4(v)"
+   }
+  ]
+ },
+ {
+  "id": "vayvandana",
+  "audience": [
+   "senior"
+  ],
+  "cat": "Health",
+  "name": "Ayushman Vay Vandana (70+)",
+  "value": "Cover up to ₹5 lakh",
+  "ver": "0.2",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "age",
+    "label": "Age proof / Aadhaar record",
+    "required": true
+   }
+  ],
+  "source": "https://www.nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf",
+  "note": "Age is taken from the Aadhaar record. The cover is shared within a family. State participation is not modelled.",
+  "retrieved": "2026-12-05",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "H1",
+    "fact": "age",
+    "op": "gte",
+    "value": 70,
+    "text": "Aged 70 or above",
+    "clause": "NHA senior-citizen FAQ 1, 3"
+   }
+  ]
+ },
+ {
+  "id": "apy",
+  "audience": [
+   "general"
+  ],
+  "cat": "Pension",
+  "name": "Atal Pension Yojana",
+  "value": "₹1,000 to ₹5,000 a month from age 60",
+  "ver": "0.2",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "actionable_facts": [
+   "bank"
+  ],
+  "documents": [
+   {
+    "id": "indian_citizen",
+    "label": "Indian citizenship / identity proof",
+    "required": true
+   },
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Savings bank account evidence",
+    "required": true
+   }
+  ],
+  "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf",
+  "note": "A contributory scheme for Indian citizens who join between ages 18 and 40; eligible subscribers contribute until age 60. Taxpayer exclusion applies to new enrolments from 1 October 2022.",
+  "retrieved": "2026-12-05",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "P1",
+    "fact": "age",
+    "op": "between",
+    "value": [
+     18,
+     40
+    ],
+    "text": "Aged 18 to 40",
+    "clause": "PIB APY note: eligibility"
+   },
+   {
+    "id": "P2",
+    "fact": "bank",
+    "op": "eq",
+    "value": true,
+    "text": "Has a bank account",
+    "clause": "PIB APY note: auto-debit"
+   },
+   {
+    "id": "P3",
+    "fact": "income_tax",
+    "op": "eq",
+    "value": false,
+    "text": "Not an income-tax payer at enrolment",
+    "clause": "PIB APY note: from 1 Oct 2022"
+   },
+   {
+    "id": "P4",
+    "fact": "indian_citizen",
+    "op": "eq",
+    "value": true,
+    "text": "Applicant is an Indian citizen",
+    "clause": "PIB APY note: target group"
+   }
+  ]
+ },
+ {
+  "id": "pmegp",
+  "audience": [
+   "founder"
+  ],
+  "cat": "Business",
+  "name": "Prime Minister’s Employment Generation Programme (manufacturing example)",
+  "value": "Credit-linked margin-money subsidy; bank appraisal required",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": "Revised guidelines 2023",
+  "valid_to": null,
+  "source": "https://kviconline.gov.in/pmegpeportal/dashboard/notification/Revised_PMEGP_Scheme_Guidelines_07122023_compressed.pdf",
+  "note": "Prototype rule pack covers new manufacturing units and the ₹50 lakh project-cost ceiling. Projects above ₹10 lakh also require Class VIII pass evidence. It omits the negative list, applicant-category subsidy rates, bank appraisal, prior-assistance checks and other scheme conditions. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-05",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "documents": [
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "new_enterprise",
+    "label": "New-unit declaration",
+    "required": true
+   },
+   {
+    "id": "project_cost",
+    "label": "Project report and cost evidence",
+    "required": true
+   }
+  ],
+  "rules": [
+   {
+    "id": "M1",
+    "fact": "age",
+    "op": "gte",
+    "value": 18,
+    "text": "Applicant is at least 18",
+    "clause": "PMEGP Revised Guidelines, beneficiary eligibility"
+   },
+   {
+    "id": "M2",
+    "fact": "new_enterprise",
+    "op": "eq",
+    "value": true,
+    "text": "Project is a new unit",
+    "clause": "PMEGP Revised Guidelines, new units"
+   },
+   {
+    "id": "M3",
+    "fact": "manufacturing",
+    "op": "eq",
+    "value": true,
+    "text": "Manufacturing project pack selected",
+    "clause": "PMEGP Revised Guidelines, project sectors"
+   },
+   {
+    "id": "M4",
+    "fact": "project_cost",
+    "op": "lte",
+    "value": 5000000,
+    "text": "Manufacturing project cost does not exceed ₹50 lakh",
+    "clause": "PMEGP Revised Guidelines, maximum project cost"
+   },
+   {
+    "id": "M5",
+    "fact": "project_cost",
+    "op": "conditional_lte",
+    "value": {
+     "threshold": 1000000,
+     "fact": "education8",
+     "required": true
+    },
+    "text": "Projects above ₹10 lakh require at least Class VIII pass",
+    "clause": "PMEGP Revised Guidelines, beneficiary eligibility"
+   }
+  ]
+ },
+ {
+  "id": "lek_ladki",
+  "audience": [
+   "general"
+  ],
+  "cat": "Family Welfare",
+  "name": "Lek Ladki Yojana (Maharashtra)",
+  "value": "Stage-linked assistance up to ₹1,01,000",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "state",
+   "region": "Maharashtra"
+  },
+  "freshness_days": 180,
+  "valid_from": "2023-04-01",
+  "valid_to": null,
+  "source": "https://www.womenchild.maharashtra.gov.in/sites/default/files/inline-files/Citizen_Charter_0.pdf",
+  "note": "Rule pack covers the published baseline: Maharashtra residence, eligible birth date, Yellow/Orange ration card, income ceiling, bank account and family-planning condition where applicable. Stage-specific and household exceptions need review. Reviewed by the team.",
+  "retrieved": "2026-12-05",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "documents": [
+   {
+    "id": "girl_child_cutoff",
+    "label": "Girl child birth certificate",
+    "required": true
+   },
+   {
+    "id": "family_composition_eligible",
+    "label": "Birth and family-composition documents",
+    "required": true
+   },
+   {
+    "id": "ration_card",
+    "label": "Yellow or Orange ration card",
+    "required": true
+   },
+   {
+    "id": "income",
+    "label": "Income certificate (not over ₹1 lakh/year)",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Beneficiary bank account proof",
+    "required": true
+   },
+   {
+    "id": "family_planning",
+    "label": "Family-planning certificate",
+    "required": true,
+    "when_fact": "family_planning_required"
+   }
+  ],
+  "rules": [
+   {
+    "id": "L1",
+    "fact": "state",
+    "op": "eq",
+    "value": "Maharashtra",
+    "text": "Family is resident in Maharashtra",
+    "clause": "Government Resolution 30 Oct 2023, eligibility"
+   },
+   {
+    "id": "L2",
+    "fact": "girl_child_cutoff",
+    "op": "eq",
+    "value": true,
+    "text": "Girl child was born on or after 1 April 2023",
+    "clause": "Citizen Charter, eligibility 1"
+   },
+   {
+    "id": "L3",
+    "fact": "ration_card",
+    "op": "in",
+    "value": [
+     "Yellow",
+     "Orange"
+    ],
+    "text": "Family holds a Yellow or Orange ration card",
+    "clause": "Citizen Charter, eligibility 1"
+   },
+   {
+    "id": "L4",
+    "fact": "income",
+    "op": "lte",
+    "value": 100000,
+    "text": "Annual family income is at most ₹1 lakh",
+    "clause": "Citizen Charter, eligibility 7"
+   },
+   {
+    "id": "L5",
+    "fact": "bank",
+    "op": "eq",
+    "value": true,
+    "text": "Beneficiary has a bank account",
+    "clause": "Citizen Charter, eligibility 6"
+   },
+   {
+    "id": "L6",
+    "fact": "family_composition_eligible",
+    "op": "eq",
+    "value": true,
+    "text": "Girl-child birth and family-composition conditions are met",
+    "clause": "Citizen Charter, eligibility 1, 3–4"
+   },
+   {
+    "id": "L7",
+    "fact": "family_planning_required",
+    "op": "conditional_required",
+    "value": {
+     "evidence_fact": "family_planning",
+     "required": true
+    },
+    "text": "Family-planning proof is required only at specified installment stages",
+    "clause": "Citizen Charter, eligibility 2–4"
+   }
+  ]
+ },
+ {
+  "id": "pmfby",
+  "audience": [
+   "farmer"
+  ],
+  "cat": "Agriculture",
+  "name": "PM Fasal Bima Yojana",
+  "value": "Crop insurance; farmer premium 2% (Kharif), 1.5% (Rabi foodgrain and oilseeds), up to 5% (commercial and horticultural crops)",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "land_status",
+    "label": "Land record or tenancy / sharecropping proof",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Bank account evidence",
+    "required": true
+   }
+  ],
+  "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1739993",
+  "note": "Farmer premium is 2% for Kharif crops, 1.5% for Rabi foodgrain and oilseeds, and up to 5% for commercial and horticultural crops. Loanee farmers are enrolled through their loan account. Enrolment is open only inside each season's cut-off dates, which are not modelled. State notification of crops and areas decides what is insurable. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "F1",
+    "fact": "occupation",
+    "op": "eq",
+    "value": "Farmer",
+    "text": "Applicant is a farmer",
+    "clause": "PMFBY Operational Guidelines, eligibility"
+   },
+   {
+    "id": "F2",
+    "fact": "notified_crop",
+    "op": "eq",
+    "value": true,
+    "text": "Grows a notified crop in a notified area",
+    "clause": "PMFBY Operational Guidelines, scope"
+   },
+   {
+    "id": "F3",
+    "fact": "land_status",
+    "op": "in",
+    "value": [
+     "Owner",
+     "Tenant",
+     "Sharecropper"
+    ],
+    "text": "Owner, tenant or sharecropper cultivating the land (insurable interest)",
+    "clause": "PMFBY Operational Guidelines, eligible farmers"
+   },
+   {
+    "id": "F4",
+    "fact": "bank",
+    "op": "eq",
+    "value": true,
+    "text": "Has a bank account for premium and claim payment",
+    "clause": "PMFBY Operational Guidelines, enrolment"
+   }
+  ]
+ },
+ {
+  "id": "kcc",
+  "audience": [
+   "farmer"
+  ],
+  "cat": "Agriculture",
+  "name": "Kisan Credit Card",
+  "value": "Short-term farm credit, interest subvention available",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "land_status",
+    "label": "Land record or tenancy proof",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Bank account evidence",
+    "required": true
+   },
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   }
+  ],
+  "source": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/402MD09973277BFE449CC8E21A0C9634191F2.PDF",
+  "note": "The credit limit and interest subvention rates are revised by the government; they are not modelled. Allied activities (animal husbandry, fisheries) have separate conditions. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "K1",
+    "fact": "occupation",
+    "op": "eq",
+    "value": "Farmer",
+    "text": "Applicant is a farmer",
+    "clause": "KCC scheme guidelines, eligible borrowers"
+   },
+   {
+    "id": "K2",
+    "fact": "age",
+    "op": "between",
+    "value": [
+     18,
+     75
+    ],
+    "text": "Aged 18 to 75",
+    "clause": "KCC scheme guidelines, age"
+   },
+   {
+    "id": "K3",
+    "fact": "land_status",
+    "op": "in",
+    "value": [
+     "Owner",
+     "Tenant",
+     "Sharecropper"
+    ],
+    "text": "Owner-cultivator, tenant or sharecropper",
+    "clause": "KCC scheme guidelines, eligible borrowers"
+   },
+   {
+    "id": "K4",
+    "fact": "bank",
+    "op": "eq",
+    "value": true,
+    "text": "Has a bank account",
+    "clause": "KCC scheme guidelines, account"
+   },
+   {
+    "id": "K5",
+    "fact": "loan_defaulter",
+    "op": "eq",
+    "value": false,
+    "text": "Not a defaulter on a bank loan",
+    "clause": "KCC scheme guidelines, bank norms"
+   }
+  ]
+ },
+ {
+  "id": "kusum",
+  "audience": [
+   "farmer"
+  ],
+  "cat": "Agriculture",
+  "name": "PM-KUSUM (solar pumps)",
+  "value": "Subsidy on standalone solar irrigation pump",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "land_record",
+    "label": "Land record",
+    "required": true
+   },
+   {
+    "id": "pump_status",
+    "label": "Current pump or connection details",
+    "required": true
+   }
+  ],
+  "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jun/doc202261766501.pdf",
+  "note": "Implemented state by state, so state participation, quotas and the farmer's share vary and are not modelled. Check the current scheme period on mnre.gov.in before use. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "U1",
+    "fact": "occupation",
+    "op": "eq",
+    "value": "Farmer",
+    "text": "Applicant is a farmer",
+    "clause": "PM-KUSUM guidelines, Component B beneficiaries"
+   },
+   {
+    "id": "U2",
+    "fact": "land_record",
+    "op": "eq",
+    "value": true,
+    "text": "Has agricultural land in the land records",
+    "clause": "PM-KUSUM guidelines, Component B"
+   },
+   {
+    "id": "U3",
+    "fact": "pump_status",
+    "op": "in",
+    "value": [
+     "Diesel pump",
+     "No grid connection"
+    ],
+    "text": "Irrigates with a diesel pump or has no grid connection",
+    "clause": "PM-KUSUM guidelines, Component B"
+   }
+  ]
+ },
+ {
+  "id": "pmkmy",
+  "audience": [
+   "farmer"
+  ],
+  "cat": "Agriculture",
+  "name": "PM Kisan Maan-Dhan Yojana",
+  "value": "₹3,000 a month pension from age 60",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "land_record",
+    "label": "Land record",
+    "required": true
+   },
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Bank account evidence",
+    "required": true
+   }
+  ],
+  "source": "https://pmkisan.gov.in/Documents/PM-KMY%20-%20Operational%20Guidelines.pdf",
+  "note": "A contributory pension scheme. The full PM-KISAN style exclusion list is only partly modelled (income tax and government service). Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "D1",
+    "fact": "age",
+    "op": "between",
+    "value": [
+     18,
+     40
+    ],
+    "text": "Aged 18 to 40",
+    "clause": "PM-KMY Operational Guidelines, entry age"
+   },
+   {
+    "id": "D2",
+    "fact": "land_record",
+    "op": "eq",
+    "value": true,
+    "text": "Has cultivable land in the land records",
+    "clause": "PM-KMY Operational Guidelines, eligibility"
+   },
+   {
+    "id": "D3",
+    "fact": "land_hectares",
+    "op": "lte",
+    "value": 2,
+    "text": "Holds at most 2 hectares (small or marginal farmer)",
+    "clause": "PM-KMY Operational Guidelines, eligibility"
+   },
+   {
+    "id": "D4",
+    "fact": "social_security_member",
+    "op": "eq",
+    "value": false,
+    "text": "Not a member of NPS, ESIC or EPFO",
+    "clause": "PM-KMY Operational Guidelines, exclusions"
+   },
+   {
+    "id": "D5",
+    "fact": "income_tax",
+    "op": "eq",
+    "value": false,
+    "text": "Not an income-tax payer",
+    "clause": "PM-KMY Operational Guidelines, exclusions"
+   },
+   {
+    "id": "D6",
+    "fact": "govt_service",
+    "op": "eq",
+    "value": false,
+    "text": "No excluded government service or pension in the family",
+    "clause": "PM-KMY Operational Guidelines, exclusions"
+   },
+   {
+    "id": "D7",
+    "fact": "bank",
+    "op": "eq",
+    "value": true,
+    "text": "Has a bank account for auto-debit",
+    "clause": "PM-KMY Operational Guidelines, enrolment"
+   }
+  ]
+ },
+ {
+  "id": "aif",
+  "audience": [
+   "farmer"
+  ],
+  "cat": "Agriculture",
+  "name": "Agriculture Infrastructure Fund",
+  "value": "3% interest subvention for up to 7 years on loans up to ₹2 crore per location",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "agri_infra_project",
+    "label": "Detailed project report",
+    "required": true
+   },
+   {
+    "id": "loan_amount",
+    "label": "Loan amount and bank sanction details",
+    "required": true
+   }
+  ],
+  "source": "https://pmkisan.gov.in/Documents/Operational%20Guidelines%20of%20Financing%20Facility%20under%20Agriculture%20Infrastructure%20Fund.pdf",
+  "note": "Open to farmers, FPOs, PACS and other cooperatives, agri-entrepreneurs and startups. The ₹2 crore cap applies per location, and the 3% interest subvention lasts for at most 7 years. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "A1",
+    "fact": "occupation",
+    "op": "any_of",
+    "value": {
+     "branches": [
+      [
+       {
+        "fact": "occupation",
+        "op": "in",
+        "value": [
+         "Farmer",
+         "Entrepreneur"
+        ]
+       }
+      ],
+      [
+       {
+        "fact": "agri_organisation",
+        "op": "eq",
+        "value": true
+       }
+      ]
+     ]
+    },
+    "text": "Applicant is a farmer or agri-entrepreneur, or a PACS, FPO or cooperative",
+    "clause": "AIF Operational Guidelines, eligible beneficiaries"
+   },
+   {
+    "id": "A2",
+    "fact": "agri_infra_project",
+    "op": "eq",
+    "value": true,
+    "text": "Project is post-harvest or community farm infrastructure",
+    "clause": "AIF Operational Guidelines, eligible projects"
+   },
+   {
+    "id": "A3",
+    "fact": "loan_amount",
+    "op": "lte",
+    "value": 20000000,
+    "text": "Loan is at most ₹2 crore per location for the interest subvention (3% for at most 7 years)",
+    "clause": "AIF Operational Guidelines, financial support"
+   }
+  ]
+ },
+ {
+  "id": "sc_pms",
+  "audience": [
+   "student"
+  ],
+  "cat": "Education",
+  "name": "Post-Matric Scholarship for SC students",
+  "value": "Tuition fee and maintenance allowance",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "social_category",
+    "label": "Caste certificate",
+    "required": true
+   },
+   {
+    "id": "income",
+    "label": "Family income certificate",
+    "required": true
+   },
+   {
+    "id": "study_level",
+    "label": "Institution and course proof",
+    "required": true
+   }
+  ],
+  "source": "https://sje.gujarat.gov.in/dscw/assets/downloads/gr6_dscw_sje_02092022.pdf",
+  "note": "The income ceiling is ₹2.5 lakh in the older guideline; a raise to ₹4.5 lakh was reported, so confirm the current figure. The scheme is run through the states, so domicile conditions apply and are not modelled. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "P1",
+    "fact": "social_category",
+    "op": "eq",
+    "value": "SC",
+    "text": "Belongs to a Scheduled Caste",
+    "clause": "Post-Matric Scholarship for SCs guidelines, eligibility"
+   },
+   {
+    "id": "P2",
+    "fact": "income",
+    "op": "lte",
+    "value": 250000,
+    "text": "Family income at most ₹2.5 lakh a year",
+    "clause": "Post-Matric Scholarship for SCs guidelines, income ceiling"
+   },
+   {
+    "id": "P3",
+    "fact": "study_level",
+    "op": "in",
+    "value": [
+     "Class 11-12",
+     "Degree or higher (non-technical)",
+     "AICTE technical degree or diploma"
+    ],
+    "text": "Studying a post-matric course (Class 11 or above)",
+    "clause": "Post-Matric Scholarship for SCs guidelines, courses"
+   },
+   {
+    "id": "P4",
+    "fact": "other_scholarship",
+    "op": "eq",
+    "value": false,
+    "text": "No other scholarship or fee waiver for the same purpose",
+    "clause": "Post-Matric Scholarship for SCs guidelines, eligibility"
+   },
+   {
+    "id": "P5",
+    "fact": "indian_citizen",
+    "op": "eq",
+    "value": true,
+    "text": "Indian citizen",
+    "clause": "Post-Matric Scholarship for SCs guidelines, eligibility"
+   }
+  ]
+ },
+ {
+  "id": "yasasvi",
+  "audience": [
+   "student"
+  ],
+  "cat": "Education",
+  "name": "PM-YASASVI (OBC / EBC / DNT)",
+  "value": "Up to ₹75,000 (Class 9-10) or ₹1,25,000 (Class 11-12) a year in a Top Class School",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "social_category",
+    "label": "Category certificate",
+    "required": true
+   },
+   {
+    "id": "income",
+    "label": "Family income certificate",
+    "required": true
+   }
+  ],
+  "source": "https://socialjustice.gov.in/",
+  "note": "This pack models the Top Class School Education strand for OBC, EBC and DNT students (Class 9 or 11, family income at most ₹2.5 lakh). The pre-matric and post-matric strands have their own conditions and are not modelled. Selection is through an entrance test and slots are limited, so meeting the conditions does not guarantee an award. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "Y1",
+    "fact": "social_category",
+    "op": "in",
+    "value": [
+     "OBC",
+     "EBC",
+     "DNT"
+    ],
+    "text": "Belongs to the OBC, EBC or DNT category",
+    "clause": "PM-YASASVI guidelines, eligibility"
+   },
+   {
+    "id": "Y2",
+    "fact": "income",
+    "op": "lte",
+    "value": 250000,
+    "text": "Family income at most ₹2.5 lakh a year",
+    "clause": "PM-YASASVI guidelines, income ceiling"
+   },
+   {
+    "id": "Y3",
+    "fact": "study_level",
+    "op": "in",
+    "value": [
+     "Class 9",
+     "Class 11-12"
+    ],
+    "text": "Studying in Class 9 or Class 11 (Top Class School strand)",
+    "clause": "PM-YASASVI guidelines, Top Class School entry classes"
+   },
+   {
+    "id": "Y4",
+    "fact": "indian_citizen",
+    "op": "eq",
+    "value": true,
+    "text": "Indian citizen",
+    "clause": "PM-YASASVI guidelines, eligibility"
+   }
+  ]
+ },
+ {
+  "id": "pragati",
+  "audience": [
+   "student"
+  ],
+  "cat": "Education",
+  "name": "Pragati Scholarship for girl students (AICTE)",
+  "value": "₹50,000 a year towards technical education",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "income",
+    "label": "Family income certificate",
+    "required": true
+   },
+   {
+    "id": "study_level",
+    "label": "Admission proof",
+    "required": true
+   }
+  ],
+  "source": "https://www.aicte-india.org/schemes/students-development-schemes",
+  "note": "Limited to two girls per family, and to students admitted to the first year or lateral entry. Applications for 2026-27 reportedly closed on 31 October 2026, according to an institute's copy of the AICTE notice; confirm the current status on the AICTE portal. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "G1",
+    "fact": "gender",
+    "op": "eq",
+    "value": "Female",
+    "text": "Applicant is a girl or woman",
+    "clause": "Pragati scheme guidelines, eligibility"
+   },
+   {
+    "id": "G2",
+    "fact": "study_level",
+    "op": "eq",
+    "value": "AICTE technical degree or diploma",
+    "text": "Admitted to an AICTE-approved technical degree or diploma",
+    "clause": "Pragati scheme guidelines, courses"
+   },
+   {
+    "id": "G3",
+    "fact": "income",
+    "op": "lte",
+    "value": 800000,
+    "text": "Family income at most ₹8 lakh a year",
+    "clause": "Pragati scheme guidelines, income ceiling"
+   }
+  ]
+ },
+ {
+  "id": "nmmss",
+  "audience": [
+   "student"
+  ],
+  "cat": "Education",
+  "name": "National Means-cum-Merit Scholarship",
+  "value": "₹12,000 a year",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "income",
+    "label": "Parental income certificate",
+    "required": true
+   },
+   {
+    "id": "prev_marks_pct",
+    "label": "Class VII and Class VIII marksheets",
+    "required": true
+   }
+  ],
+  "source": "https://scholarships.gov.in/",
+  "note": "Selection is through a state-level test and slots are limited. The marks condition has two stages: 55% in the Class VII exam (relaxed by 5% for SC/ST) is needed to sit the state test, and the same percentage in Class VIII applies at selection. The school must be a government, aided or local-body school, which is not modelled. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "N1",
+    "fact": "study_level",
+    "op": "eq",
+    "value": "Class 9",
+    "text": "Studying in Class 9",
+    "clause": "NMMSS guidelines, eligibility"
+   },
+   {
+    "id": "N2",
+    "fact": "education8",
+    "op": "eq",
+    "value": true,
+    "text": "Passed Class VIII",
+    "clause": "NMMSS guidelines, eligibility"
+   },
+   {
+    "id": "N3",
+    "fact": "prev_marks_pct",
+    "op": "any_of",
+    "value": {
+     "branches": [
+      [
+       {
+        "fact": "prev_marks_pct",
+        "op": "gte",
+        "value": 55
+       }
+      ],
+      [
+       {
+        "fact": "social_category",
+        "op": "in",
+        "value": [
+         "SC",
+         "ST"
+        ]
+       },
+       {
+        "fact": "prev_marks_pct",
+        "op": "gte",
+        "value": 50
+       }
+      ]
+     ]
+    },
+    "text": "At least 55% marks (50% for SC and ST): in Class VII to sit the state test, and in Class VIII at selection",
+    "clause": "NMMSS guidelines §2.2 (Class VII, to appear in the test) and §3.2 (Class VIII, at selection)"
+   },
+   {
+    "id": "N4",
+    "fact": "income",
+    "op": "lte",
+    "value": 350000,
+    "text": "Parental income at most ₹3.5 lakh a year",
+    "clause": "NMMSS guidelines, income ceiling"
+   }
+  ]
+ },
+ {
+  "id": "vidyalaxmi",
+  "audience": [
+   "student"
+  ],
+  "cat": "Education",
+  "name": "PM-Vidyalaxmi (education loan)",
+  "value": "Collateral-free education loan with interest subvention",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "admitted_top_institution",
+    "label": "Admission letter",
+    "required": true
+   },
+   {
+    "id": "income",
+    "label": "Family income certificate",
+    "required": true
+   }
+  ],
+  "source": "https://pmvidyalaxmi.co.in/",
+  "note": "Collateral-free loans are available beyond the income condition; the income rule here is for the interest subvention only. Qualifying institutions are the NIRF top 100, state institutions ranked 101 to 200, and all central government institutions. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "V1",
+    "fact": "admitted_top_institution",
+    "op": "eq",
+    "value": true,
+    "text": "Admitted to a qualifying institution (NIRF top 100, state institution ranked 101 to 200, or any central government institution)",
+    "clause": "PM-Vidyalaxmi guidelines, eligible institutions"
+   },
+   {
+    "id": "V2",
+    "fact": "other_scholarship",
+    "op": "eq",
+    "value": false,
+    "text": "No other government scholarship or interest subvention",
+    "clause": "PM-Vidyalaxmi guidelines, eligibility"
+   },
+   {
+    "id": "V3",
+    "fact": "income",
+    "op": "lte",
+    "value": 800000,
+    "text": "Family income at most ₹8 lakh a year (for the interest subvention)",
+    "clause": "PM-Vidyalaxmi guidelines, interest subvention"
+   },
+   {
+    "id": "V4",
+    "fact": "indian_citizen",
+    "op": "eq",
+    "value": true,
+    "text": "Indian citizen",
+    "clause": "PM-Vidyalaxmi guidelines, eligibility"
+   }
+  ]
+ },
+ {
+  "id": "ignoaps",
+  "audience": [
+   "senior"
+  ],
+  "cat": "Pension",
+  "name": "Indira Gandhi National Old Age Pension Scheme",
+  "value": "Monthly pension (central share plus state top-up)",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "bpl",
+    "label": "BPL card or list entry",
+    "required": true
+   }
+  ],
+  "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025117686801.pdf",
+  "note": "The central amount differs for ages 60 to 79 and 80 and above, and states add their own top-up. The BPL list used varies by state. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "O1",
+    "fact": "age",
+    "op": "gte",
+    "value": 60,
+    "text": "Aged 60 or above",
+    "clause": "NSAP guidelines, IGNOAPS eligibility"
+   },
+   {
+    "id": "O2",
+    "fact": "bpl",
+    "op": "eq",
+    "value": true,
+    "text": "Belongs to a Below Poverty Line household",
+    "clause": "NSAP guidelines, IGNOAPS eligibility"
+   },
+   {
+    "id": "O3",
+    "fact": "indian_citizen",
+    "op": "eq",
+    "value": true,
+    "text": "Indian citizen",
+    "clause": "NSAP guidelines, IGNOAPS eligibility"
+   }
+  ]
+ },
+ {
+  "id": "rvy",
+  "audience": [
+   "senior"
+  ],
+  "cat": "Health",
+  "name": "Rashtriya Vayoshri Yojana",
+  "value": "Free physical aids and assisted-living devices",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "bpl",
+    "label": "BPL card",
+    "required": true
+   },
+   {
+    "id": "age_related_impairment",
+    "label": "Medical assessment of impairment",
+    "required": true
+   }
+  ],
+  "source": "https://socialjustice.gov.in/",
+  "note": "Covers BPL senior citizens with age-related impairments. Whether households just above the BPL line qualify needs checking against the guideline. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "R1",
+    "fact": "age",
+    "op": "gte",
+    "value": 60,
+    "text": "Aged 60 or above",
+    "clause": "RVY guidelines, eligibility"
+   },
+   {
+    "id": "R2",
+    "fact": "bpl",
+    "op": "eq",
+    "value": true,
+    "text": "Belongs to a Below Poverty Line household",
+    "clause": "RVY guidelines, eligibility"
+   },
+   {
+    "id": "R3",
+    "fact": "age_related_impairment",
+    "op": "eq",
+    "value": true,
+    "text": "Has an age-related impairment (for example low vision, hearing loss, loss of teeth, reduced mobility)",
+    "clause": "RVY guidelines, eligible impairments"
+   }
+  ]
+ },
+ {
+  "id": "scss",
+  "audience": [
+   "senior"
+  ],
+  "cat": "Savings",
+  "name": "Senior Citizens' Savings Scheme",
+  "value": "Government-backed savings with quarterly interest",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "retired_superannuation",
+    "label": "Retirement order or benefits letter (ages 55 to 59)",
+    "required": true
+   }
+  ],
+  "source": "https://www.indiapost.gov.in/",
+  "note": "Deposit limits and the interest rate are revised by the government and are not modelled. A person aged 55 to 59 who has retired from service (on superannuation or otherwise) must open the account within one month of receiving retirement benefits. Defence personnel (other than civilian defence employees) can qualify from age 50; that age is not modelled. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "S1",
+    "fact": "age",
+    "op": "any_of",
+    "value": {
+     "branches": [
+      [
+       {
+        "fact": "age",
+        "op": "gte",
+        "value": 60
+       }
+      ],
+      [
+       {
+        "fact": "age",
+        "op": "between",
+        "value": [
+         55,
+         59
+        ]
+       },
+       {
+        "fact": "retired_superannuation",
+        "op": "eq",
+        "value": true
+       }
+      ]
+     ]
+    },
+    "text": "Aged 60 or above, or aged 55 to 59 and retired from service (on superannuation or otherwise)",
+    "clause": "SCSS Rules, eligible depositors"
+   },
+   {
+    "id": "S2",
+    "fact": "indian_citizen",
+    "op": "eq",
+    "value": true,
+    "text": "Resident Indian (NRIs are not eligible)",
+    "clause": "SCSS Rules, eligible depositors"
+   }
+  ]
+ },
+ {
+  "id": "annapurna",
+  "audience": [
+   "senior"
+  ],
+  "cat": "Food security",
+  "name": "Annapurna Scheme",
+  "value": "10 kg of food grains a month",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "bpl",
+    "label": "BPL card",
+    "required": true
+   }
+  ],
+  "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025117686801.pdf",
+  "note": "Eligibility is tied to the Indira Gandhi National Old Age Pension Scheme (IGNOAPS), so the age condition is 60 or above. Run through the states in recent years, so the rules and amount vary by state. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "W1",
+    "fact": "age",
+    "op": "gte",
+    "value": 60,
+    "text": "Aged 60 or above",
+    "clause": "Annapurna scheme guidelines, eligibility (tied to IGNOAPS, age 60)"
+   },
+   {
+    "id": "W2",
+    "fact": "bpl",
+    "op": "eq",
+    "value": true,
+    "text": "Eligible for the old-age pension, meaning a BPL household",
+    "clause": "Annapurna scheme guidelines, eligibility"
+   },
+   {
+    "id": "W3",
+    "fact": "receives_pension",
+    "op": "eq",
+    "value": false,
+    "text": "Not already receiving an old-age pension",
+    "clause": "Annapurna scheme guidelines, eligibility"
+   }
+  ]
+ },
+ {
+  "id": "pmsby",
+  "audience": [
+   "senior"
+  ],
+  "cat": "Insurance",
+  "name": "Pradhan Mantri Suraksha Bima Yojana",
+  "value": "₹2 lakh accident cover for ₹20 a year",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Savings bank account evidence",
+    "required": true
+   }
+  ],
+  "source": "https://jansuraksha.gov.in/",
+  "note": "Cover is available only up to age 70, so it helps senior citizens aged 60 to 70 and not older. Premium is auto-debited each year. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "B1",
+    "fact": "age",
+    "op": "between",
+    "value": [
+     18,
+     70
+    ],
+    "text": "Aged 18 to 70",
+    "clause": "PMSBY scheme document, eligibility"
+   },
+   {
+    "id": "B2",
+    "fact": "bank",
+    "op": "eq",
+    "value": true,
+    "text": "Has a savings bank account with auto-debit consent",
+    "clause": "PMSBY scheme document, eligibility"
+   }
+  ]
+ },
+ {
+  "id": "mudra",
+  "audience": [
+   "founder"
+  ],
+  "cat": "Business",
+  "name": "PM Mudra Yojana",
+  "value": "Collateral-free business loan up to ₹20 lakh",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "loan_amount",
+    "label": "Business plan and loan amount",
+    "required": true
+   },
+   {
+    "id": "age",
+    "label": "Age and identity proof",
+    "required": true
+   }
+  ],
+  "source": "https://www.mudra.org.in/",
+  "note": "The ₹20 lakh cap applies from 24 October 2024 (PIB). The Tarun Plus tier (₹10 lakh to ₹20 lakh) is open only to people who have repaid a Tarun loan. The other loan categories (Shishu, Kishor, Tarun) are not modelled separately. The bank decides on the loan. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "Q1",
+    "fact": "indian_citizen",
+    "op": "eq",
+    "value": true,
+    "text": "Indian citizen",
+    "clause": "PMMY guidelines, eligibility"
+   },
+   {
+    "id": "Q2",
+    "fact": "age",
+    "op": "gte",
+    "value": 18,
+    "text": "Aged 18 or above",
+    "clause": "PMMY guidelines, eligibility"
+   },
+   {
+    "id": "Q3",
+    "fact": "nonfarm_business",
+    "op": "eq",
+    "value": true,
+    "text": "Non-farm income-generating business (manufacturing, trading or services)",
+    "clause": "PMMY guidelines, eligible activities"
+   },
+   {
+    "id": "Q4",
+    "fact": "loan_amount",
+    "op": "lte",
+    "value": 2000000,
+    "text": "Loan needed is at most ₹20 lakh",
+    "clause": "PMMY guidelines, loan limit"
+   },
+   {
+    "id": "Q5",
+    "fact": "loan_defaulter",
+    "op": "eq",
+    "value": false,
+    "text": "Not a defaulter on a bank loan",
+    "clause": "PMMY guidelines, bank norms"
+   },
+   {
+    "id": "Q6",
+    "fact": "loan_amount",
+    "op": "conditional_lte",
+    "value": {
+     "threshold": 1000000,
+     "fact": "repaid_tarun_loan",
+     "required": true
+    },
+    "text": "Loans above ₹10 lakh (Tarun Plus) need an earlier Tarun loan to have been repaid",
+    "clause": "PMMY guidelines, Tarun Plus tier"
+   }
+  ]
+ },
+ {
+  "id": "standup",
+  "audience": [
+   "founder"
+  ],
+  "cat": "Business",
+  "name": "Stand-Up India",
+  "value": "Bank loan of ₹10 lakh to ₹1 crore for a new enterprise",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "loan_amount",
+    "label": "Project report and loan amount",
+    "required": true
+   },
+   {
+    "id": "age",
+    "label": "Age proof",
+    "required": true
+   }
+  ],
+  "source": "https://www.standupmitra.in/",
+  "note": "Meant for new (greenfield) enterprises of SC, ST or women entrepreneurs. The scheme period was extended to 2025 and a successor was announced in the 2025 Budget, so confirm the current status. For firms, the share held by eligible owners also matters. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "T1",
+    "fact": "age",
+    "op": "gte",
+    "value": 18,
+    "text": "Aged 18 or above",
+    "clause": "Stand-Up India scheme guidelines, eligibility"
+   },
+   {
+    "id": "T2",
+    "fact": "gender",
+    "op": "any_of",
+    "value": {
+     "branches": [
+      [
+       {
+        "fact": "gender",
+        "op": "eq",
+        "value": "Female"
+       }
+      ],
+      [
+       {
+        "fact": "social_category",
+        "op": "in",
+        "value": [
+         "SC",
+         "ST"
+        ]
+       }
+      ]
+     ]
+    },
+    "text": "Woman, or belongs to a Scheduled Caste or Scheduled Tribe",
+    "clause": "Stand-Up India scheme guidelines, eligibility"
+   },
+   {
+    "id": "T3",
+    "fact": "new_enterprise",
+    "op": "eq",
+    "value": true,
+    "text": "First-time (greenfield) enterprise",
+    "clause": "Stand-Up India scheme guidelines, greenfield"
+   },
+   {
+    "id": "T4",
+    "fact": "loan_amount",
+    "op": "between",
+    "value": [
+     1000000,
+     10000000
+    ],
+    "text": "Loan needed is between ₹10 lakh and ₹1 crore",
+    "clause": "Stand-Up India scheme guidelines, loan size"
+   },
+   {
+    "id": "T5",
+    "fact": "loan_defaulter",
+    "op": "eq",
+    "value": false,
+    "text": "Not a defaulter on a bank loan",
+    "clause": "Stand-Up India scheme guidelines, bank norms"
+   }
+  ]
+ },
+ {
+  "id": "cgtmse",
+  "audience": [
+   "founder"
+  ],
+  "cat": "Business",
+  "name": "CGTMSE collateral-free credit guarantee",
+  "value": "Collateral-free loans up to ₹10 crore",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "msme_registered",
+    "label": "Udyam registration",
+    "required": true
+   },
+   {
+    "id": "loan_amount",
+    "label": "Loan sanction details",
+    "required": true
+   }
+  ],
+  "source": "https://www.cgtmse.in/",
+  "note": "The guarantee ceiling is ₹10 crore from 1 April 2025. Some activities are excluded and the full exclusion list is not modelled. The loan must come from a member lending institution. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "E1",
+    "fact": "msme_registered",
+    "op": "eq",
+    "value": true,
+    "text": "Micro or small enterprise",
+    "clause": "CGTMSE scheme guidelines, eligible borrowers"
+   },
+   {
+    "id": "E2",
+    "fact": "loan_amount",
+    "op": "lte",
+    "value": 100000000,
+    "text": "Credit facility is at most ₹10 crore",
+    "clause": "CGTMSE scheme guidelines, guarantee ceiling (₹10 crore from 1 April 2025)"
+   },
+   {
+    "id": "E3",
+    "fact": "loan_defaulter",
+    "op": "eq",
+    "value": false,
+    "text": "Not a defaulter on a bank loan",
+    "clause": "CGTMSE scheme guidelines, eligibility"
+   }
+  ]
+ },
+ {
+  "id": "pmfme",
+  "audience": [
+   "founder"
+  ],
+  "cat": "Business",
+  "name": "PM Formalisation of Micro Food Processing Enterprises",
+  "value": "35% credit-linked subsidy, up to ₹10 lakh",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "food_processing",
+    "label": "Unit details and licence",
+    "required": true
+   },
+   {
+    "id": "bank",
+    "label": "Bank account evidence",
+    "required": true
+   }
+  ],
+  "source": "https://pmfme.mofpi.gov.in/",
+  "note": "For existing micro food-processing units, not new ones, which is the opposite of the PMEGP new-unit condition. Confirm the scheme's current period and the unit-size limits. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "X1",
+    "fact": "food_processing",
+    "op": "eq",
+    "value": true,
+    "text": "Food-processing unit",
+    "clause": "PMFME scheme guidelines, eligible units"
+   },
+   {
+    "id": "X2",
+    "fact": "new_enterprise",
+    "op": "eq",
+    "value": false,
+    "text": "Existing unit, not a new enterprise",
+    "clause": "PMFME scheme guidelines, existing units"
+   },
+   {
+    "id": "X3",
+    "fact": "age",
+    "op": "gte",
+    "value": 18,
+    "text": "Aged 18 or above",
+    "clause": "PMFME scheme guidelines, eligibility"
+   },
+   {
+    "id": "X4",
+    "fact": "bank",
+    "op": "eq",
+    "value": true,
+    "text": "Has a bank account",
+    "clause": "PMFME scheme guidelines, eligibility"
+   }
+  ]
+ },
+ {
+  "id": "sisfs",
+  "audience": [
+   "founder"
+  ],
+  "cat": "Startup",
+  "name": "Startup India Seed Fund Scheme",
+  "value": "Seed funding for prototype and market entry",
+  "ver": "0.1",
+  "jurisdiction": {
+   "country": "IN",
+   "level": "national",
+   "region": null
+  },
+  "freshness_days": 365,
+  "valid_from": null,
+  "valid_to": null,
+  "documents": [
+   {
+    "id": "dpiit_recognised",
+    "label": "DPIIT recognition certificate",
+    "required": true
+   },
+   {
+    "id": "years_incorporated",
+    "label": "Certificate of incorporation",
+    "required": true
+   }
+  ],
+  "source": "https://seedfund.startupindia.gov.in/",
+  "note": "The scheme period was 2021 to 2026, so confirm that it is still open. The Indian-promoter shareholding condition and sector limits are not modelled. If it has closed, replace it with plain DPIIT recognition. Reviewed by the team; this is not an application decision.",
+  "retrieved": "2026-12-06",
+  "review": "reviewed",
+  "reviewed_by": "Reviewed by the team",
+  "rules": [
+   {
+    "id": "Z1",
+    "fact": "dpiit_recognised",
+    "op": "eq",
+    "value": true,
+    "text": "Startup is recognised by DPIIT",
+    "clause": "SISFS guidelines, eligibility"
+   },
+   {
+    "id": "Z2",
+    "fact": "years_incorporated",
+    "op": "lte",
+    "value": 2,
+    "text": "Incorporated no more than 2 years ago",
+    "clause": "SISFS guidelines, eligibility"
+   },
+   {
+    "id": "Z3",
+    "fact": "prior_govt_funding_over_10L",
+    "op": "eq",
+    "value": false,
+    "text": "No more than ₹10 lakh of earlier central or state government support",
+    "clause": "SISFS guidelines, eligibility"
+   }
+  ]
+ }
+]

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EnlaziaIQ</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('enlazia-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>#language{width:auto;min-width:106px;padding:9px 11px}</style>
+</head>
+<body>
+<div id="cursorLight" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="nav">
+  <a class="brand" href="#/"><img src="assets/mark.jpg" alt="">Enlazia<b>IQ</b></a>
+  <nav><a href="#/">Home</a><a href="#/how-it-works">How it works</a><a href="#/find-my-benefits">Find My Benefits</a><a href="#/is-it-safe">Is it safe?</a><a href="#/technology">Technology</a><a href="/apply">Prepare My Application</a></nav>
+  <span class="row"><select id="language" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="nl">Nederlands</option><option value="es">Español</option></select><button class="chip" id="theme" aria-pressed="false">Dark</button></span>
+</header>
+
+<main id="top">
+
+<!-- HOME: one scrollable page; buttons open the other pages -->
+<div class="page" data-page="home">
+<section class="hero hero-banner wrap">
+  <img class="hero-bg" src="assets/hero.jpg" alt="Students, a farmer, a senior citizen and an entrepreneur looking at EnlaziaIQ scheme matches on a laptop" width="1397" height="704" fetchpriority="high">
+  <div class="hero-copy">
+    <p class="pill"><i></i>Government benefits · India</p>
+    <h1>Find government schemes you qualify for.<br><em>See why.</em> Apply with confidence.</h1>
+    <p class="lede">Describe yourself. We find your schemes and check your papers.</p>
+    <div class="cta">
+      <a class="btn" href="#/find-my-benefits" data-magnet><span>Find my benefits</span><b>→</b></a>
+      <button class="btn ghost" id="tour" data-magnet><span>Watch 20-second demo</span><b>▶</b></button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap map">
+  <h2>See your <em>matches</em></h2>
+  <p class="lead">Pick a profession. A window opens with the schemes/yojanas that may suit that kind of person. Tap a scheme to see why.</p>
+  <div class="chips" id="heroChips" role="group" aria-label="Choose a profession"></div>
+</section>
+<div class="orbit-modal" id="orbitModal" hidden>
+  <div class="orbit card" role="dialog" aria-modal="true" aria-label="Schemes that may suit this profession">
+    <button class="orbit-close" id="orbitClose" type="button" aria-label="Close">&times;</button>
+    <canvas id="graph" aria-label="Links between you and schemes"></canvas>
+    <div class="legend"><span class="eligible">Eligible</span><span class="unknown">Need more info</span><span class="not">Not eligible</span></div>
+  </div>
+</div>
+
+<section class="wrap">
+  <h2>What is <em>EnlaziaIQ?</em></h2>
+  <p class="lead">EnlaziaIQ helps you find government schemes/yojanas you may get. Tell us about yourself, and we show which ones fit, why, what is missing, and whether your papers are ready.</p>
+  <div class="trio">
+    <article class="card"><h3>Hard to find</h3><p>Schemes/yojanas are spread over many websites and PDFs. Most people don't know what to search for.</p></article>
+    <article class="card"><h3>Hard to understand</h3><p>Rules about age, income, place and work are written in difficult language. Even a confident chatbot can get them wrong.</p></article>
+    <article class="card"><h3>Eligible is not the same as ready</h3><p>An old certificate, a missing stamp or a different name can stop your application even when you qualify.</p></article>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>How it <em>works</em></h2>
+  <p class="lead">Three easy steps.</p>
+  <div class="trio">
+    <article class="card"><small class="n">Step 1</small><h3>Tell us about you</h3><p>Write a few lines in your own words.</p></article>
+    <article class="card"><small class="n">Step 2</small><h3>See your matches</h3><p>We show schemes/yojanas that may suit you, and why.</p></article>
+    <article class="card"><small class="n">Step 3</small><h3>Get your papers ready</h3><p>We check your documents before you apply.</p></article>
+  </div>
+  <div class="cta"><button class="btn ghost" data-route="how-it-works"><span>See how it works</span><b>→</b></button></div>
+</section>
+
+<section class="wrap">
+  <h2>Who is it <em>for?</em></h2>
+  <div class="duo" style="margin-top:28px">
+    <article class="card"><h3>For people</h3><p>Farmers, students, senior citizens, small-business owners and families looking for support.</p></article>
+    <article class="card"><h3>For organisations</h3><p>NGOs, universities, banks, CSR teams and help centres can use the same engine to help many people at once. Bulk screening, readiness checks, case dashboards and an API are on the roadmap.</p></article>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Built to say <em>"I don't know"</em></h2>
+  <p class="lead">When we are not sure, we say so. Rules decide your result, not the AI, and nothing here is a promise of approval.</p>
+  <div class="cta"><button class="btn ghost" data-route="is-it-safe"><span>Is it safe?</span><b>→</b></button></div>
+</section>
+
+<section class="wrap cta-band">
+  <h2>Ready to <em>start?</em></h2>
+  <a class="btn" href="#/find-my-benefits"><span>Find my benefits</span><b>→</b></a>
+</section>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="page" data-page="how-it-works" hidden>
+<section class="wrap">
+  <h2>How it <em>works</em></h2>
+  <p class="lead">Follow Ramesh, an example farmer, through five steps. Tap a step.</p>
+  <div class="explorer">
+    <div class="steps" id="steps" role="tablist"></div>
+    <div class="card detail" id="detail" role="tabpanel" aria-live="polite"></div>
+  </div>
+  <div class="cta"><a class="btn" href="#/find-my-benefits"><span>Find my benefits</span><b>→</b></a></div>
+</section>
+</div>
+
+<!-- FIND MY BENEFITS (the working tool) -->
+<div class="page" data-page="find-my-benefits" hidden>
+<section class="wrap">
+  <h2>Find My <em>Benefits</em></h2>
+  <p class="note">This demo has 26 schemes/yojanas in India, reviewed by the team, for farmers, students, senior citizens and entrepreneurs. People and sample documents are made up. When AI is switched on, your text is sent to Google's Gemini, so do not enter real personal details.</p>
+  <div class="shell">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+</div>
+
+<!-- IS IT SAFE -->
+<div class="page" data-page="is-it-safe" hidden>
+<section class="wrap">
+  <h2>Built to say <em>"I don't know"</em></h2>
+  <p class="lead">Here is what we do, and what we do not promise.</p>
+  <div class="trust">
+    <article class="card"><h3>Rules decide</h3><p>AI helps read and explain. It cannot change an eligibility result.</p></article>
+    <article class="card"><h3>Papers are checked, not authenticated</h3><p>We look at the visible fields. Only the issuing office can confirm a certificate is genuine.</p></article>
+    <article class="card"><h3>No promise of approval</h3><p>Approval and payment stay with the government department.</p></article>
+    <article class="card"><h3>Made to grow</h3><p>India comes first. Another country can be added to the same engine as a new set of rules.</p></article>
+  </div>
+  <article class="card" style="margin-top:14px"><h3>Your information</h3><p>This demo uses made-up people. Uploaded images are read in memory and discarded. Saved records need your consent and are deleted automatically after a set time. When AI is switched on, your text is sent to Google's Gemini, so do not enter real personal details.</p></article>
+</section>
+</div>
+
+<!-- TECHNOLOGY (for engineers and judges) -->
+<div class="page" data-page="technology" hidden>
+<section class="wrap">
+  <h2>Under the <em>hood</em></h2>
+  <p class="lead">For engineers and judges. A fixed rules engine makes every decision. AI is used only to read and explain. Server features need the backend running.</p>
+  <article class="card"><h3>Bounded agent workflow</h3><p>A controller picks from a fixed set of tools: read the story, evaluate the rules, plan the next question, then write and verify an explanation. It can never grant eligibility. Every step is recorded in a trace.</p></article>
+  <div class="flow">
+    <div class="layer"><h3>Experience</h3><div class="nodes"><span>Story intake</span><span>Find My Benefits</span><span>Hindi, English, Dutch and Spanish UI</span></div></div>
+    <div class="layer"><h3>AI assistance</h3><div class="nodes"><span>Gemini fact extraction (needs key)</span><span>Gemini document reading (needs key)</span><span>Verified explanations</span></div></div>
+    <div class="layer"><h3>Decision core</h3><div class="nodes"><span>Rules engine</span><span>Proof trace</span><span>Claim verifier</span><span>Question planner</span></div></div>
+    <div class="layer"><h3>Reliability</h3><div class="nodes"><span>Report review queue</span><span>Regression cases</span><span>CI gate workflow</span></div></div>
+    <div class="layer"><h3>Data</h3><div class="nodes"><span>Twenty-six rule packs reviewed by the team</span><span>Python API and SQLite</span></div></div>
+  </div>
+  <h3 style="margin-top:34px">Measured results</h3>
+  <p class="sub">From the reports in the repository. All use synthetic data and are not real-world accuracy.</p>
+  <div class="scroll card" style="margin-top:12px"><table>
+    <tr><th>Test</th><th>Result</th><th>What it shows</th></tr>
+    <tr><td>Eligibility rules vs. synthetic labels</td><td>234 of 234</td><td>The engine follows its encoded rules</td></tr>
+    <tr><td>Document checks vs. synthetic cases</td><td>78 of 78</td><td>Visible-field checks only; no OCR or authenticity claim</td></tr>
+    <tr><td>Regression gate</td><td>108 of 108</td><td>Known cases keep passing</td></tr>
+    <tr><td>Claim verifier, hand-written claims</td><td>64 of 69 correct; 48 of 48 unsupported claims stopped</td><td>No unsupported claim wrongly passed in this set</td></tr>
+    <tr><td>Engine speed, one CPU, engine only</td><td>p95 6.9 ms</td><td>2,000 rule packs checked for 200 profiles</td></tr>
+  </table></div>
+  <div class="card logic">
+    <h3>Try the three-valued rule</h3>
+    <p>Rule: household income is at most ₹4,50,000. Choose what we know.</p>
+    <div class="row" id="logic"><button class="chip" data-income="250000">₹2,50,000</button><button class="chip" data-income="600000">₹6,00,000</button><button class="chip" data-income="">Not told yet</button></div>
+    <div id="logicOut" aria-live="polite"></div>
+  </div>
+  <div class="card logic">
+    <h3>Claim verifier</h3>
+    <p>Type something an AI might say. It is checked against the scheme/yojana chosen in Find My Benefits.</p>
+    <div class="row" style="margin-top:12px"><input id="claim" aria-label="Claim to verify" value="You are guaranteed to get this benefit."><button class="btn small" id="verify"><span>Verify claim</span></button></div><div id="verdict"></div>
+  </div>
+  <div class="logic" id="reliab" style="margin-top:34px"></div>
+</section>
+</div>
+
+</main>
+<footer class="wrap">EnlaziaIQ · Preliminary guidance, not an official determination</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/facts-i18n.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/i18n-extra.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+<script src="/js/countries.js"></script><script src="/js/coverage.js"></script><script src="/js/navfit.js"></script>
+</body>
+</html>

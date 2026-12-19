@@ -1,0 +1,1287 @@
+[
+ {
+  "id": "RG-001",
+  "scheme": "csss",
+  "note": "Income exactly on the ceiling qualifies",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 450000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-002",
+  "scheme": "csss",
+  "note": "Missing income is never assumed",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-003",
+  "scheme": "csss",
+  "note": "One rupee over the ceiling is rejected",
+  "facts": {
+   "occupation": "Student",
+   "top20": true,
+   "regular_course": true,
+   "other_scholarship": false,
+   "income": 450001
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-004",
+  "scheme": "apy",
+  "note": "Age 40 is included",
+  "facts": {
+   "age": 40,
+   "bank": true,
+   "income_tax": false,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-005",
+  "scheme": "apy",
+  "note": "Income-tax payer is rejected",
+  "facts": {
+   "age": 30,
+   "bank": true,
+   "income_tax": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-006",
+  "scheme": "vayvandana",
+  "note": "Age 70 is included",
+  "facts": {
+   "age": 70
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-007",
+  "scheme": "vayvandana",
+  "note": "Age 69 is rejected",
+  "facts": {
+   "age": 69
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-008",
+  "scheme": "pmkisan",
+  "note": "Unanswered exclusions stay unknown",
+  "facts": {
+   "land_record": true,
+   "land_2019": true,
+   "income_tax": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-009",
+  "scheme": "pmegp",
+  "note": "Manufacturing PMEGP demonstration profile",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-010",
+  "scheme": "pmegp",
+  "note": "Manufacturing cost ceiling is inclusive",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 5000000,
+   "education8": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-011",
+  "scheme": "pmegp",
+  "note": "Cost above the manufacturing ceiling is rejected",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 5000001,
+   "education8": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-012",
+  "scheme": "pmegp",
+  "note": "Class VIII evidence is unknown above ₹10 lakh",
+  "facts": {
+   "age": 31,
+   "new_enterprise": true,
+   "manufacturing": true,
+   "project_cost": 4000000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-013",
+  "scheme": "pmegp",
+  "note": "Existing enterprise does not meet new-unit condition",
+  "facts": {
+   "age": 31,
+   "new_enterprise": false,
+   "manufacturing": true,
+   "project_cost": 4000000,
+   "education8": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-014",
+  "scheme": "lek_ladki",
+  "note": "Maharashtra baseline profile; conditional certificate not required at this stage",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-015",
+  "scheme": "lek_ladki",
+  "note": "State-specific programme is not applicable outside Maharashtra",
+  "facts": {
+   "state": "Karnataka",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "not_applicable"
+ },
+ {
+  "id": "RG-016",
+  "scheme": "lek_ladki",
+  "note": "Income above the stated ceiling is rejected",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 100001,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-017",
+  "scheme": "lek_ladki",
+  "note": "Missing household condition remains unknown",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "income": 80000,
+   "bank": true,
+   "family_planning": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-018",
+  "scheme": "lek_ladki",
+  "note": "Required installment certificate must be confirmed",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-019",
+  "scheme": "lek_ladki",
+  "note": "Missing applicable family-planning certificate fails the condition",
+  "facts": {
+   "state": "Maharashtra",
+   "girl_child_cutoff": true,
+   "ration_card": "Yellow",
+   "income": 80000,
+   "bank": true,
+   "family_composition_eligible": true,
+   "family_planning_required": true,
+   "family_planning": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N001",
+  "scheme": "pmfby",
+  "note": "All encoded conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "land_status": "Tenant",
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N002",
+  "scheme": "pmfby",
+  "note": "Crop not notified",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": false,
+   "land_status": "Tenant",
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N003",
+  "scheme": "pmfby",
+  "note": "Land relationship not stated",
+  "facts": {
+   "occupation": "Farmer",
+   "notified_crop": true,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N004",
+  "scheme": "kcc",
+  "note": "All encoded conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N005",
+  "scheme": "kcc",
+  "note": "Age 76 is above the 75 limit",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 76,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N006",
+  "scheme": "kcc",
+  "note": "Default status not stated",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 75,
+   "land_status": "Owner",
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N007",
+  "scheme": "kcc",
+  "note": "Age 18 is on the lower boundary",
+  "facts": {
+   "occupation": "Farmer",
+   "age": 18,
+   "land_status": "Owner",
+   "bank": true,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N008",
+  "scheme": "kusum",
+  "note": "All encoded conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true,
+   "pump_status": "Diesel pump"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N009",
+  "scheme": "kusum",
+  "note": "Already on a grid pump",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true,
+   "pump_status": "Grid pump"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N010",
+  "scheme": "kusum",
+  "note": "Pump situation not stated",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N011",
+  "scheme": "kusum",
+  "note": "No grid connection qualifies",
+  "facts": {
+   "occupation": "Farmer",
+   "land_record": true,
+   "pump_status": "No grid connection"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N012",
+  "scheme": "pmkmy",
+  "note": "All encoded conditions met",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N013",
+  "scheme": "pmkmy",
+  "note": "More than 2 hectares",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2.5,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N014",
+  "scheme": "pmkmy",
+  "note": "Pension membership not stated",
+  "facts": {
+   "age": 40,
+   "land_record": true,
+   "land_hectares": 2,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N015",
+  "scheme": "pmkmy",
+  "note": "Age 41 is above 40",
+  "facts": {
+   "age": 41,
+   "land_record": true,
+   "land_hectares": 2,
+   "social_security_member": false,
+   "income_tax": false,
+   "govt_service": false,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N016",
+  "scheme": "aif",
+  "note": "All encoded conditions met",
+  "facts": {
+   "occupation": "Farmer",
+   "agri_infra_project": true,
+   "loan_amount": 20000000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N017",
+  "scheme": "aif",
+  "note": "Loan above ₹2 crore",
+  "facts": {
+   "occupation": "Farmer",
+   "agri_infra_project": true,
+   "loan_amount": 20000001
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N018",
+  "scheme": "aif",
+  "note": "Project type not stated",
+  "facts": {
+   "occupation": "Farmer",
+   "loan_amount": 20000000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N019",
+  "scheme": "aif",
+  "note": "Salaried applicant, not a PACS, FPO or cooperative",
+  "facts": {
+   "occupation": "Salaried",
+   "agri_infra_project": true,
+   "loan_amount": 20000000,
+   "agri_organisation": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N020",
+  "scheme": "sc_pms",
+  "note": "All encoded conditions met",
+  "facts": {
+   "social_category": "SC",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N021",
+  "scheme": "sc_pms",
+  "note": "Not an SC applicant",
+  "facts": {
+   "social_category": "General",
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N022",
+  "scheme": "sc_pms",
+  "note": "Category not stated",
+  "facts": {
+   "income": 250000,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N023",
+  "scheme": "sc_pms",
+  "note": "Income just above ₹2.5 lakh",
+  "facts": {
+   "social_category": "SC",
+   "income": 250001,
+   "study_level": "Degree or higher (non-technical)",
+   "other_scholarship": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N024",
+  "scheme": "yasasvi",
+  "note": "All encoded conditions met",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N025",
+  "scheme": "yasasvi",
+  "note": "Class 10 is not an entry class",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 10",
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N026",
+  "scheme": "yasasvi",
+  "note": "Income not stated",
+  "facts": {
+   "social_category": "OBC",
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N027",
+  "scheme": "yasasvi",
+  "note": "Class 11 entry",
+  "facts": {
+   "social_category": "OBC",
+   "income": 250000,
+   "study_level": "Class 11-12",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N028",
+  "scheme": "pragati",
+  "note": "All encoded conditions met",
+  "facts": {
+   "gender": "Female",
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N029",
+  "scheme": "pragati",
+  "note": "Scheme is for girls",
+  "facts": {
+   "gender": "Male",
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800000
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N030",
+  "scheme": "pragati",
+  "note": "Gender left blank, never assumed",
+  "facts": {
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N031",
+  "scheme": "pragati",
+  "note": "Income just above ₹8 lakh",
+  "facts": {
+   "gender": "Female",
+   "study_level": "AICTE technical degree or diploma",
+   "income": 800001
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N032",
+  "scheme": "nmmss",
+  "note": "All encoded conditions met",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 55,
+   "income": 350000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N033",
+  "scheme": "nmmss",
+  "note": "54% is below 55% for general category",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 54,
+   "income": 350000,
+   "social_category": "General"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N034",
+  "scheme": "nmmss",
+  "note": "Marks not stated",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "income": 350000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N035",
+  "scheme": "nmmss",
+  "note": "SC applicant needs only 50%",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 50,
+   "income": 350000,
+   "social_category": "SC"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N036",
+  "scheme": "nmmss",
+  "note": "ST applicant below 50%",
+  "facts": {
+   "study_level": "Class 9",
+   "education8": true,
+   "prev_marks_pct": 49,
+   "income": 350000,
+   "social_category": "ST"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N037",
+  "scheme": "vidyalaxmi",
+  "note": "All encoded conditions met",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": false,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N038",
+  "scheme": "vidyalaxmi",
+  "note": "Already has another scholarship",
+  "facts": {
+   "admitted_top_institution": true,
+   "other_scholarship": true,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N039",
+  "scheme": "vidyalaxmi",
+  "note": "Institution not stated",
+  "facts": {
+   "other_scholarship": false,
+   "income": 800000,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N040",
+  "scheme": "ignoaps",
+  "note": "All encoded conditions met",
+  "facts": {
+   "age": 60,
+   "bpl": true,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N041",
+  "scheme": "ignoaps",
+  "note": "Not a BPL household",
+  "facts": {
+   "age": 60,
+   "bpl": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N042",
+  "scheme": "ignoaps",
+  "note": "BPL status not stated",
+  "facts": {
+   "age": 60,
+   "indian_citizen": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N043",
+  "scheme": "ignoaps",
+  "note": "Age 59 is below 60",
+  "facts": {
+   "age": 59,
+   "bpl": true,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N044",
+  "scheme": "rvy",
+  "note": "All encoded conditions met",
+  "facts": {
+   "age": 61,
+   "bpl": true,
+   "age_related_impairment": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N045",
+  "scheme": "rvy",
+  "note": "No age-related impairment",
+  "facts": {
+   "age": 61,
+   "bpl": true,
+   "age_related_impairment": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N046",
+  "scheme": "rvy",
+  "note": "Impairment not stated",
+  "facts": {
+   "age": 61,
+   "bpl": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N047",
+  "scheme": "scss",
+  "note": "All encoded conditions met",
+  "facts": {
+   "age": 58,
+   "retired_superannuation": true,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N048",
+  "scheme": "scss",
+  "note": "Aged 58 but not retired from service",
+  "facts": {
+   "age": 58,
+   "retired_superannuation": false,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N049",
+  "scheme": "scss",
+  "note": "Residency not stated",
+  "facts": {
+   "age": 58,
+   "retired_superannuation": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N050",
+  "scheme": "scss",
+  "note": "Aged 60 qualifies without retirement",
+  "facts": {
+   "age": 60,
+   "retired_superannuation": false,
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N051",
+  "scheme": "scss",
+  "note": "Aged 54 is too young even if retired",
+  "facts": {
+   "age": 54,
+   "retired_superannuation": true,
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N052",
+  "scheme": "annapurna",
+  "note": "All encoded conditions met",
+  "facts": {
+   "age": 65,
+   "bpl": true,
+   "receives_pension": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N053",
+  "scheme": "annapurna",
+  "note": "Already receives a pension",
+  "facts": {
+   "age": 65,
+   "bpl": true,
+   "receives_pension": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N054",
+  "scheme": "annapurna",
+  "note": "Pension status not stated",
+  "facts": {
+   "age": 65,
+   "bpl": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N055",
+  "scheme": "pmsby",
+  "note": "All encoded conditions met",
+  "facts": {
+   "age": 70,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N056",
+  "scheme": "pmsby",
+  "note": "Age 71 is above the 70 limit",
+  "facts": {
+   "age": 71,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N057",
+  "scheme": "pmsby",
+  "note": "Bank account not stated",
+  "facts": {
+   "age": 70
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N058",
+  "scheme": "mudra",
+  "note": "All encoded conditions met (Tarun Plus repayment condition satisfied)",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N059",
+  "scheme": "mudra",
+  "note": "Farm activity is outside Mudra",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": false,
+   "loan_amount": 2000000,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N060",
+  "scheme": "mudra",
+  "note": "Loan amount not stated",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N061",
+  "scheme": "mudra",
+  "note": "Loan above ₹20 lakh",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 2000001,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N062",
+  "scheme": "standup",
+  "note": "All encoded conditions met",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N063",
+  "scheme": "standup",
+  "note": "Neither a woman nor SC/ST",
+  "facts": {
+   "age": 30,
+   "gender": "Male",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false,
+   "social_category": "General"
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N064",
+  "scheme": "standup",
+  "note": "Loan amount not stated",
+  "facts": {
+   "age": 30,
+   "gender": "Female",
+   "new_enterprise": true,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N065",
+  "scheme": "standup",
+  "note": "SC/ST man qualifies",
+  "facts": {
+   "age": 30,
+   "gender": "Male",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false,
+   "social_category": "ST"
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N066",
+  "scheme": "standup",
+  "note": "Category not stated, never assumed",
+  "facts": {
+   "age": 30,
+   "gender": "Male",
+   "new_enterprise": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N067",
+  "scheme": "cgtmse",
+  "note": "All encoded conditions met",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 50000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N068",
+  "scheme": "cgtmse",
+  "note": "Not a micro or small enterprise",
+  "facts": {
+   "msme_registered": false,
+   "loan_amount": 50000000,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N069",
+  "scheme": "cgtmse",
+  "note": "Enterprise size not stated",
+  "facts": {
+   "loan_amount": 50000000,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N070",
+  "scheme": "cgtmse",
+  "note": "Loan above ₹10 crore",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 100000001,
+   "loan_defaulter": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N071",
+  "scheme": "pmfme",
+  "note": "All encoded conditions met",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": false,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N072",
+  "scheme": "pmfme",
+  "note": "New unit, scheme is for existing units",
+  "facts": {
+   "food_processing": true,
+   "new_enterprise": true,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N073",
+  "scheme": "pmfme",
+  "note": "Unit type not stated",
+  "facts": {
+   "new_enterprise": false,
+   "age": 18,
+   "bank": true
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N074",
+  "scheme": "sisfs",
+  "note": "All encoded conditions met",
+  "facts": {
+   "dpiit_recognised": true,
+   "years_incorporated": 2,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N075",
+  "scheme": "sisfs",
+  "note": "Older than 2 years",
+  "facts": {
+   "dpiit_recognised": true,
+   "years_incorporated": 3,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N076",
+  "scheme": "sisfs",
+  "note": "Recognition not stated",
+  "facts": {
+   "years_incorporated": 2,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N077",
+  "scheme": "sisfs",
+  "note": "Not DPIIT recognised",
+  "facts": {
+   "dpiit_recognised": false,
+   "years_incorporated": 2,
+   "prior_govt_funding_over_10L": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N078",
+  "scheme": "cgtmse",
+  "note": "Loan above ₹5 crore but within the ₹10 crore ceiling",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 50000001,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N079",
+  "scheme": "cgtmse",
+  "note": "Loan exactly at the ₹10 crore ceiling",
+  "facts": {
+   "msme_registered": true,
+   "loan_amount": 100000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N080",
+  "scheme": "annapurna",
+  "note": "Aged 60 qualifies",
+  "facts": {
+   "age": 60,
+   "bpl": true,
+   "receives_pension": false
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N081",
+  "scheme": "annapurna",
+  "note": "Aged 59 is below the IGNOAPS age",
+  "facts": {
+   "age": 59,
+   "bpl": true,
+   "receives_pension": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N082",
+  "scheme": "aif",
+  "note": "PACS, FPO or cooperative applicant qualifies",
+  "facts": {
+   "occupation": "Salaried",
+   "agri_organisation": true,
+   "agri_infra_project": true,
+   "loan_amount": 20000000
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N083",
+  "scheme": "aif",
+  "note": "Applicant type not fully stated",
+  "facts": {
+   "occupation": "Salaried",
+   "agri_infra_project": true,
+   "loan_amount": 20000000
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N084",
+  "scheme": "yasasvi",
+  "note": "EBC student in Class 9",
+  "facts": {
+   "social_category": "EBC",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N085",
+  "scheme": "yasasvi",
+  "note": "DNT student in Class 11",
+  "facts": {
+   "social_category": "DNT",
+   "income": 250000,
+   "study_level": "Class 11-12",
+   "indian_citizen": true
+  },
+  "expect": "eligible"
+ },
+ {
+  "id": "RG-N086",
+  "scheme": "yasasvi",
+  "note": "General category is outside the OBC, EBC and DNT strands",
+  "facts": {
+   "social_category": "General",
+   "income": 250000,
+   "study_level": "Class 9",
+   "indian_citizen": true
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N087",
+  "scheme": "mudra",
+  "note": "Loan above ₹10 lakh and no repaid Tarun loan",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 1500000,
+   "loan_defaulter": false,
+   "repaid_tarun_loan": false
+  },
+  "expect": "not"
+ },
+ {
+  "id": "RG-N088",
+  "scheme": "mudra",
+  "note": "Loan above ₹10 lakh, repayment of a Tarun loan not stated",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 1500000,
+   "loan_defaulter": false
+  },
+  "expect": "unknown"
+ },
+ {
+  "id": "RG-N089",
+  "scheme": "mudra",
+  "note": "Loan at ₹10 lakh needs no Tarun repayment",
+  "facts": {
+   "indian_citizen": true,
+   "age": 18,
+   "nonfarm_business": true,
+   "loan_amount": 1000000,
+   "loan_defaulter": false
+  },
+  "expect": "eligible"
+ }
+]

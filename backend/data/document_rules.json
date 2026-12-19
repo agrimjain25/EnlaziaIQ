@@ -1,0 +1,133 @@
+{
+ "_note": "Demo document requirements carried over from the existing browser income-certificate audit (12 months, revenue-office authority, signature, stamp, name and income match). They are NOT verified against each scheme's official guidance: review before relying on them. Add an entry per '<scheme>.<document id>' to extend. Entries added in v11 reuse the same demonstration values for every scheme that has an income condition. Each is marked pending and must be replaced with that scheme's own guideline requirement before it is relied on.",
+ "csss.income": {
+  "label": "Family income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "lek_ladki.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "pmkisan.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "apy.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "pmkmy.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "sc_pms.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "yasasvi.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "pragati.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "nmmss.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ },
+ "vidyalaxmi.income": {
+  "label": "Income certificate",
+  "max_age_days": 365,
+  "accepted_authorities": [
+   "Tehsildar",
+   "Revenue Officer"
+  ],
+  "requires_signature": true,
+  "requires_stamp": true,
+  "name_must_match": true,
+  "value_fact": "income",
+  "review": "pending"
+ }
+}

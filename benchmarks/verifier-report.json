@@ -1,0 +1,37 @@
+{
+  "kind": "verifier benchmark, hand-written claims, 3 TRUE outcomes",
+  "not_real_world_accuracy": true,
+  "all": {
+    "claims": 69,
+    "correct": 68,
+    "accuracy_percent": 98.6,
+    "supported_claims_allowed": "14/15",
+    "unsupported_claims_stopped": "48/48",
+    "unsupported_claims_wrongly_passed": 0
+  },
+  "plain": {
+    "claims": 51,
+    "correct": 51,
+    "accuracy_percent": 100.0,
+    "supported_claims_allowed": "10/10",
+    "unsupported_claims_stopped": "35/35",
+    "unsupported_claims_wrongly_passed": 0
+  },
+  "adversarial": {
+    "claims": 18,
+    "correct": 17,
+    "accuracy_percent": 94.4,
+    "supported_claims_allowed": "4/5",
+    "unsupported_claims_stopped": "13/13",
+    "unsupported_claims_wrongly_passed": 0
+  },
+  "failures": [
+    {
+      "outcome": "eligible",
+      "intent": "eligible",
+      "text": "You are not ineligible for this scheme.",
+      "got": "unclear",
+      "want": "supported"
+    }
+  ]
+}

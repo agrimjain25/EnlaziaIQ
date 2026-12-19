@@ -1,0 +1,330 @@
+{
+ "age": {
+  "label": "Age",
+  "type": "number",
+  "q": "How old are you?"
+ },
+ "indian_citizen": {
+  "label": "Indian citizen",
+  "type": "bool",
+  "q": "Are you an Indian citizen?"
+ },
+ "state": {
+  "label": "State",
+  "type": "select",
+  "q": "Which state do you live in?",
+  "options": [
+   "Maharashtra",
+   "Karnataka",
+   "Tamil Nadu",
+   "Delhi",
+   "Andhra Pradesh",
+   "Arunachal Pradesh",
+   "Assam",
+   "Bihar",
+   "Chhattisgarh",
+   "Goa",
+   "Gujarat",
+   "Haryana",
+   "Himachal Pradesh",
+   "Jharkhand",
+   "Kerala",
+   "Madhya Pradesh",
+   "Manipur",
+   "Meghalaya",
+   "Mizoram",
+   "Nagaland",
+   "Odisha",
+   "Punjab",
+   "Rajasthan",
+   "Sikkim",
+   "Telangana",
+   "Tripura",
+   "Uttar Pradesh",
+   "Uttarakhand",
+   "West Bengal",
+   "Jammu and Kashmir",
+   "Ladakh",
+   "Puducherry",
+   "Chandigarh",
+   "Other"
+  ]
+ },
+ "occupation": {
+  "label": "Occupation",
+  "type": "select",
+  "q": "What do you do?",
+  "options": [
+   "Farmer",
+   "Student",
+   "Entrepreneur",
+   "Salaried",
+   "Unemployed",
+   "Retired"
+  ]
+ },
+ "income": {
+  "label": "Annual family income (₹)",
+  "type": "number",
+  "q": "What is your annual family income in rupees?"
+ },
+ "bank": {
+  "label": "Savings bank account in own name",
+  "type": "bool",
+  "q": "Do you have a savings bank account in your own name?"
+ },
+ "income_tax": {
+  "label": "Income-tax payer",
+  "type": "bool",
+  "q": "Are you an income-tax payer (including tax paid in the last assessment year)?"
+ },
+ "land_record": {
+  "label": "Cultivable land in family's name in land records",
+  "type": "bool",
+  "q": "Is cultivable land recorded in your family's name in State land records?"
+ },
+ "land_2019": {
+  "label": "Land held by 1 Feb 2019, or inherited",
+  "type": "bool",
+  "q": "Did your family hold that land by 1 February 2019, or inherit it on a death since?"
+ },
+ "govt_service": {
+  "label": "Excluded government service or pension",
+  "type": "bool",
+  "q": "Is anyone in your farmer family a serving or retired government or public-body employee (other than Group D, Class IV or multi-tasking staff), or drawing such a pension of ₹10,000 or more a month?"
+ },
+ "public_office": {
+  "label": "Holds or held a listed public office",
+  "type": "bool",
+  "q": "Has anyone in your farmer family held a constitutional post, or been a minister, MP, MLA, mayor or district panchayat chairperson?"
+ },
+ "professional": {
+  "label": "Practising registered professional",
+  "type": "bool",
+  "q": "Is anyone in your farmer family a practising doctor, engineer, lawyer, chartered accountant or architect?"
+ },
+ "top20": {
+  "label": "Above 80th percentile in Class XII",
+  "type": "bool",
+  "q": "Were you above the 80th percentile of successful candidates in your stream and board in Class XII?"
+ },
+ "regular_course": {
+  "label": "Regular degree course at a recognised institution",
+  "type": "bool",
+  "q": "Are you in a regular degree course (not distance, correspondence or diploma) at a recognised institution?"
+ },
+ "other_scholarship": {
+  "label": "Receiving another scholarship or fee waiver",
+  "type": "bool",
+  "q": "Are you receiving any other scholarship, fee waiver or reimbursement?"
+ },
+ "new_enterprise": {
+  "label": "Starting a new enterprise",
+  "type": "bool",
+  "q": "Is this a new enterprise, rather than expansion of an existing unit?"
+ },
+ "project_cost": {
+  "label": "Proposed project cost (₹)",
+  "type": "number",
+  "q": "What is the proposed project cost in rupees?"
+ },
+ "manufacturing": {
+  "label": "Manufacturing project",
+  "type": "bool",
+  "q": "Is the proposed enterprise a manufacturing project?"
+ },
+ "education8": {
+  "label": "Passed Class VIII",
+  "type": "bool",
+  "q": "Have you passed at least Class VIII?"
+ },
+ "girl_child_cutoff": {
+  "label": "Girl child born on or after 1 April 2023",
+  "type": "bool",
+  "q": "Was the girl child born on or after 1 April 2023?"
+ },
+ "ration_card": {
+  "label": "Family ration-card category",
+  "type": "select",
+  "q": "Is the family ration card Yellow, Orange, or another category?",
+  "options": [
+   "Yellow",
+   "Orange",
+   "Other"
+  ]
+ },
+ "family_planning": {
+  "label": "Family-planning condition met where applicable",
+  "type": "bool",
+  "q": "Where the scheme stage requires it, can the family provide the required family-planning certificate?"
+ },
+ "family_planning_required": {
+  "label": "At a stage requiring family-planning proof",
+  "type": "bool",
+  "q": "Is this application for a scheme stage that requires family-planning proof?"
+ },
+ "family_composition_eligible": {
+  "label": "Girl-child household composition meets scheme conditions",
+  "type": "bool",
+  "q": "Does the girl's household composition meet the scheme's one/two-child conditions?"
+ },
+ "gender": {
+  "label": "Gender (optional)",
+  "type": "select",
+  "q": "What is your gender? You can leave this blank; it is only used by schemes that are reserved for women.",
+  "options": [
+   "Female",
+   "Male",
+   "Other"
+  ]
+ },
+ "social_category": {
+  "label": "Social category (optional)",
+  "type": "select",
+  "q": "Which category do you belong to? You can leave this blank; it is only used by schemes with category-based eligibility.",
+  "options": [
+   "General",
+   "OBC",
+   "SC",
+   "ST",
+   "EWS",
+   "EBC",
+   "DNT"
+  ]
+ },
+ "study_level": {
+  "label": "Current level of study",
+  "type": "select",
+  "q": "What are you studying now?",
+  "options": [
+   "Class 9",
+   "Class 10",
+   "Class 11-12",
+   "Degree or higher (non-technical)",
+   "AICTE technical degree or diploma",
+   "Other"
+  ]
+ },
+ "prev_marks_pct": {
+  "label": "Marks in last exam (%)",
+  "type": "number",
+  "q": "What percentage of marks did you get in your last qualifying exam?"
+ },
+ "admitted_top_institution": {
+  "label": "Admitted to a qualifying institution",
+  "type": "bool",
+  "q": "Are you admitted to a qualifying higher-education institution: one in the NIRF top 100, a state institution ranked 101 to 200, or any central government institution?"
+ },
+ "land_hectares": {
+  "label": "Land held (hectares)",
+  "type": "number",
+  "q": "How many hectares of cultivable land does your family hold?"
+ },
+ "land_status": {
+  "label": "Your relationship to the land",
+  "type": "select",
+  "q": "Are you an owner, tenant or sharecropper of the land you cultivate?",
+  "options": [
+   "Owner",
+   "Tenant",
+   "Sharecropper",
+   "None"
+  ]
+ },
+ "notified_crop": {
+  "label": "Grows a notified crop in a notified area",
+  "type": "bool",
+  "q": "Do you grow a crop that is notified for crop insurance in your area this season?"
+ },
+ "social_security_member": {
+  "label": "Member of NPS, ESIC or EPFO",
+  "type": "bool",
+  "q": "Are you a member of the National Pension System, ESIC or EPFO?"
+ },
+ "pump_status": {
+  "label": "Irrigation pump situation",
+  "type": "select",
+  "q": "How is your farm irrigated today?",
+  "options": [
+   "Diesel pump",
+   "No grid connection",
+   "Grid pump",
+   "Other"
+  ]
+ },
+ "agri_infra_project": {
+  "label": "Post-harvest or farm infrastructure project",
+  "type": "bool",
+  "q": "Is the project a post-harvest or community farm-infrastructure project (cold storage, warehouse, sorting, processing and so on)?"
+ },
+ "loan_defaulter": {
+  "label": "Loan defaulter",
+  "type": "bool",
+  "q": "Are you currently a defaulter on any bank loan?"
+ },
+ "bpl": {
+  "label": "Below Poverty Line household",
+  "type": "bool",
+  "q": "Does your household belong to the Below Poverty Line (BPL) list?"
+ },
+ "age_related_impairment": {
+  "label": "Age-related impairment",
+  "type": "bool",
+  "q": "Do you have an age-related impairment such as low vision, hearing loss, loss of teeth or reduced mobility?"
+ },
+ "receives_pension": {
+  "label": "Already receiving an old-age pension",
+  "type": "bool",
+  "q": "Are you already receiving an old-age pension from the government?"
+ },
+ "retired_superannuation": {
+  "label": "Retired from service",
+  "type": "bool",
+  "q": "Have you retired from service (on superannuation, voluntary retirement or otherwise)?"
+ },
+ "loan_amount": {
+  "label": "Loan amount needed (₹)",
+  "type": "number",
+  "q": "How much loan do you need, in rupees?"
+ },
+ "nonfarm_business": {
+  "label": "Non-farm income-generating business",
+  "type": "bool",
+  "q": "Is the business a non-farm activity such as manufacturing, trading or services?"
+ },
+ "msme_registered": {
+  "label": "Micro or small enterprise",
+  "type": "bool",
+  "q": "Is the enterprise a micro or small enterprise (for example with Udyam registration)?"
+ },
+ "food_processing": {
+  "label": "Food-processing unit",
+  "type": "bool",
+  "q": "Is the enterprise a food-processing unit?"
+ },
+ "dpiit_recognised": {
+  "label": "DPIIT-recognised startup",
+  "type": "bool",
+  "q": "Is your startup recognised by DPIIT under Startup India?"
+ },
+ "years_incorporated": {
+  "label": "Years since incorporation",
+  "type": "number",
+  "q": "How many years ago was the startup incorporated?"
+ },
+ "agri_organisation": {
+  "label": "PACS, FPO or cooperative applicant",
+  "type": "bool",
+  "q": "Are you applying on behalf of a primary agricultural credit society (PACS), farmer producer organisation (FPO) or agricultural cooperative?"
+ },
+ "repaid_tarun_loan": {
+  "label": "Repaid an earlier Tarun loan",
+  "type": "bool",
+  "q": "Have you taken a Tarun-tier Mudra loan (₹5 lakh to ₹10 lakh) and fully repaid it?"
+ },
+ "prior_govt_funding_over_10L": {
+  "label": "Got over ₹10 lakh of earlier government support",
+  "type": "bool",
+  "q": "Have you already received more than ₹10 lakh of financial support from a central or state government scheme?"
+ }
+}

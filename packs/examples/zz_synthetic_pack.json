@@ -1,0 +1,25 @@
+{
+  "_warning": "SYNTHETIC EXAMPLE. Not a real scheme and not a real country (ZZ is a reserved placeholder). It only demonstrates that a new jurisdiction is added as data, with no engine change.",
+  "pack": {
+    "id": "zz_example_senior_grant",
+    "cat": "Synthetic",
+    "name": "Example Senior Grant (synthetic, country ZZ)",
+    "value": "n/a",
+    "ver": "0.1",
+    "jurisdiction": {"country": "ZZ", "level": "national", "region": null},
+    "freshness_days": 365,
+    "valid_from": null,
+    "valid_to": null,
+    "documents": [{"id": "age", "label": "Age proof", "required": true}],
+    "source": "https://example.org/synthetic-guideline",
+    "note": "Synthetic demonstration pack for testing the multi-jurisdiction architecture.",
+    "retrieved": "2026-12-05",
+    "review": "pending",
+    "rules": [
+      {"id": "Z1", "fact": "age", "op": "gte", "value": 65, "text": "Applicant is at least 65", "clause": "Synthetic guideline s.1"},
+      {"id": "Z2", "fact": "income", "op": "lte", "value": 200000, "text": "Annual income is at most 200000", "clause": "Synthetic guideline s.2"},
+      {"id": "Z3", "fact": "bank", "op": "eq", "value": true, "text": "Holds a bank account", "clause": "Synthetic guideline s.3"}
+    ]
+  },
+  "new_facts": {}
+}

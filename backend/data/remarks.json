@@ -1,0 +1,73 @@
+[
+ {
+  "keys": [
+   "expired",
+   "validity",
+   "old certificate",
+   "outdated"
+  ],
+  "issue": "Document outside its validity period",
+  "cause": "The certificate was issued too long before the application date.",
+  "next": [
+   "Request a fresh certificate from the issuing office",
+   "Re-run the readiness check before resubmitting"
+  ]
+ },
+ {
+  "keys": [
+   "mismatch",
+   "does not match",
+   "name differ",
+   "spelling"
+  ],
+  "issue": "Name mismatch across records",
+  "cause": "The name on a document differs from the name on the application or bank record.",
+  "next": [
+   "Check spelling and initials on every document",
+   "Ask the issuing office to correct the record that is wrong"
+  ]
+ },
+ {
+  "keys": [
+   "seal",
+   "stamp",
+   "signature",
+   "unsigned",
+   "attest"
+  ],
+  "issue": "Missing attestation",
+  "cause": "A required signature or office stamp was not found.",
+  "next": [
+   "Take the original back to the issuing office",
+   "Upload a clear scan showing the whole page"
+  ]
+ },
+ {
+  "keys": [
+   "income limit",
+   "exceeds",
+   "above ceiling",
+   "not within"
+  ],
+  "issue": "Income condition not met",
+  "cause": "The recorded income is higher than the scheme ceiling.",
+  "next": [
+   "Confirm the figure on your certificate is correct",
+   "If it is correct, look at schemes with other conditions"
+  ]
+ },
+ {
+  "keys": [
+   "bank",
+   "account",
+   "ifsc",
+   "dbt"
+  ],
+  "issue": "Bank account problem",
+  "cause": "The account details could not be used for payment.",
+  "next": [
+   "Confirm the account is active and in your own name",
+   "Update the details on the application"
+  ]
+ }
+]

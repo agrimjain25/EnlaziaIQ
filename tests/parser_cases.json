@@ -1,0 +1,66 @@
+[
+ [
+  "I am a 45-year-old farmer living in Maharashtra.",
+  {
+   "age": 45,
+   "occupation": "Farmer",
+   "state": "Maharashtra"
+  },
+  []
+ ],
+ [
+  "I am not a farmer. I'm 30, unemployed, no bank account.",
+  {
+   "age": 30,
+   "occupation": "Unemployed",
+   "bank": false
+  },
+  []
+ ],
+ [
+  "I'm a 19 year old girl doing BTech first year, SC category, dad earns 2 lakh a year, we live in Kalyan.",
+  {
+   "age": 19,
+   "gender": "Female",
+   "occupation": "Student",
+   "social_category": "SC",
+   "state": "Maharashtra"
+  },
+  [
+   "income"
+  ]
+ ],
+ [
+  "My mother is 72 and lives with me. I run a small tailoring shop and want a loan.",
+  {
+   "occupation": "Entrepreneur"
+  },
+  [
+   "age"
+  ]
+ ],
+ [
+  "main 65 saal ka hoon, BPL card hai, gaon mein rehta hoon",
+  {
+   "age": 65,
+   "bpl": true
+  },
+  []
+ ],
+ [
+  "My father is a 70 years old farmer. I am a student.",
+  {
+   "occupation": "Student"
+  },
+  [
+   "age"
+  ]
+ ],
+ [
+  "I am a farmer and I own farmland.",
+  {
+   "land_relation": "Owner"
+  },
+  []
+ ]
+]

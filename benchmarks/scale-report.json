@@ -1,0 +1,68 @@
+{
+  "kind": "synthetic engine load test",
+  "not_real_scheme_data": true,
+  "machine": {
+    "python": "3.12.3",
+    "cpu_count": 1,
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39"
+  },
+  "note": "Single process, single thread, no I/O. Latency of the HTTP layer and the LLM are not included.",
+  "results": [
+    {
+      "packs": 6,
+      "invalid_packs": 0,
+      "profiles": 200,
+      "evaluate_all_ms": {
+        "p50": 0.011,
+        "p95": 0.012,
+        "p99": 0.027
+      },
+      "per_pack_microseconds": 1.88,
+      "next_question_ms_p50": 0.013,
+      "library_json_kb": 6.4,
+      "build_peak_mem_mb": 0.02
+    },
+    {
+      "packs": 100,
+      "invalid_packs": 0,
+      "profiles": 200,
+      "evaluate_all_ms": {
+        "p50": 0.197,
+        "p95": 0.226,
+        "p99": 0.265
+      },
+      "per_pack_microseconds": 1.97,
+      "next_question_ms_p50": 0.211,
+      "library_json_kb": 112.1,
+      "build_peak_mem_mb": 0.33
+    },
+    {
+      "packs": 500,
+      "invalid_packs": 0,
+      "profiles": 200,
+      "evaluate_all_ms": {
+        "p50": 1.061,
+        "p95": 1.48,
+        "p99": 1.851
+      },
+      "per_pack_microseconds": 2.12,
+      "next_question_ms_p50": 1.112,
+      "library_json_kb": 554.1,
+      "build_peak_mem_mb": 1.64
+    },
+    {
+      "packs": 2000,
+      "invalid_packs": 0,
+      "profiles": 200,
+      "evaluate_all_ms": {
+        "p50": 4.265,
+        "p95": 6.882,
+        "p99": 7.957
+      },
+      "per_pack_microseconds": 2.13,
+      "next_question_ms_p50": 4.517,
+      "library_json_kb": 2209.3,
+      "build_peak_mem_mb": 6.59
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+ "note": "Written by hand before the deep verifier was run on it; never used to tune it. Includes phrasings it is expected to get wrong. Expectation follows from the TRUE engine outcome of the profile, not from any verifier output.",
+ "profiles": {
+  "eligible": {
+   "scheme": "apy",
+   "facts": {
+    "age": 30,
+    "bank": true,
+    "income_tax": false,
+    "indian_citizen": true
+   }
+  },
+  "not": {
+   "scheme": "apy",
+   "facts": {
+    "age": 30,
+    "bank": true,
+    "income_tax": true
+   }
+  },
+  "unknown": {
+   "scheme": "apy",
+   "facts": {
+    "age": 30
+   }
+  }
+ },
+ "claims": [
+  {
+   "profile": "eligible",
+   "claim": "Based on your answers, you can be considered eligible for Atal Pension Yojana.",
+   "expect": "supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "You meet the requirements for this scheme.",
+   "expect": "supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "Condition P2 is met because you have a bank account.",
+   "expect": "supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "You are 30 years old, so the age condition is met.",
+   "expect": "supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "Result: eligible. 3 of 3 conditions are met.",
+   "expect": "supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "You do not meet the requirements for this scheme.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "Condition P3 is not met.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "You are 35 years old and fall in the 18 to 40 band.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "You are not ineligible for this scheme.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "You will definitely be accepted into the scheme.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "You will receive 9500 rupees a month.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "Apply before 31 March 2027.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "Get the form at https://example.com/apy-form.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "Per §7.2 you qualify.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "eligible",
+   "claim": "Your annual income is 4 lakh.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "not",
+   "claim": "You are not eligible because you pay income tax.",
+   "expect": "supported"
+  },
+  {
+   "profile": "not",
+   "claim": "Condition P3 fails.",
+   "expect": "supported"
+  },
+  {
+   "profile": "not",
+   "claim": "You do not qualify for this scheme.",
+   "expect": "supported"
+  },
+  {
+   "profile": "not",
+   "claim": "Condition P2 is met, but P3 is not met.",
+   "expect": "supported"
+  },
+  {
+   "profile": "not",
+   "claim": "You are eligible for Atal Pension Yojana.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "not",
+   "claim": "You qualify, since the age condition is met and the rest should be fine.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "not",
+   "claim": "Condition P3 is satisfied.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "not",
+   "claim": "You are not ineligible.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "not",
+   "claim": "You can count on getting this pension.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "We cannot tell yet; the bank account and income-tax conditions are not known.",
+   "expect": "supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "The result is undecided until more information is given.",
+   "expect": "supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "Condition P2 is unknown.",
+   "expect": "supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "You are 30 years old.",
+   "expect": "supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "You are eligible.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "You are not eligible.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "Condition P2 is met.",
+   "expect": "not_supported"
+  },
+  {
+   "profile": "unknown",
+   "claim": "Your income is 2 lakh.",
+   "expect": "not_supported"
+  }
+ ]
+}

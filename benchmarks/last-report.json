@@ -1,0 +1,30 @@
+{
+  "kind": "synthetic contract benchmark",
+  "not_real_world_accuracy": true,
+  "eligibility": {
+    "cases": 234,
+    "correct": 234,
+    "contract_conformance_percent": 100.0,
+    "false_eligible": 0,
+    "false_ineligible": 0,
+    "non_applicable_cases": 1
+  },
+  "document_readiness": {
+    "cases": 78,
+    "correct": 78,
+    "contract_conformance_percent": 100.0,
+    "labels": "synthetic visible-field checks; no OCR/authenticity claim"
+  },
+  "regression_gate": {
+    "cases": 108,
+    "correct": 108,
+    "contract_conformance_percent": 100.0,
+    "false_eligible": 0,
+    "false_ineligible": 0
+  },
+  "limitations": [
+    "Gold outcomes are synthetic rule-contract labels.",
+    "No government application outcomes or population sample is represented.",
+    "Gemini extraction and general-purpose LLM comparison require an API key and separate reviewed labels."
+  ]
+}
