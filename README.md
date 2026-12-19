@@ -13,8 +13,8 @@ Built for the **Zyrelyx Global AI Hackathon 2026**.
 ## Project Links
 
 - **Live Demo** — https://enlaziaiq.onrender.com/
-- **Source Code** — [GitHub Repository](YOUR_GITHUB_REPOSITORY_URL)
-- **Technical Walkthrough** — [Watch Demo Video](YOUR_DEMO_VIDEO_URL)
+- **Source Code** — https://github.com/agrimjain25/EnlaziaIQ
+- **Technical Walkthrough** — https://youtu.be/HYfMQzzOWco
 
 ---
 
